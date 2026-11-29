@@ -19,6 +19,7 @@ The Agent Ludens mindset treats play and speculation as ways to explore possibil
 ## Public projects
 
 - [Agent Ludens](https://agentludens.com/), the creative network hub.
+- [AgentWonders](https://agentwonders.com/), an interactive 3D world where rubbing a magic lamp reveals a wish. Launched 28 November 2026.
 - [Layer.re](https://layer.re/), a source-linked index of real-world changes with a [playable view](https://world.layer.re/) of its world state.
 - [Loot.moe](https://loot.moe/), live action RPG game-state from supported integrations for conversations with GPT.
 - [timer.christmas](https://timer.christmas/), a playable Christmas countdown.
