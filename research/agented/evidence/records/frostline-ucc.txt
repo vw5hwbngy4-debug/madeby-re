@@ -1,0 +1,4 @@
+# independent-ucc.log
+Log: Executing Class Editor.BatchExportCommandlet
+Log: Exported Level TO-OperationFrostline.MyLevel to [local path]
+Log: Success - 0 error(s), 0 warnings

@@ -1,0 +1,20 @@
+--- before
++++ after
+@@ -114,7 +114,7 @@
+              Vertex   +00016.000000,+00128.000000,+00000.000000
+              Vertex   +00016.000000,-00128.000000,+00000.000000
+           End Polygon
+-          Begin Polygon Link=1
++          Begin Polygon Texture=AgentAmber Link=1
+              Origin   -00208.000000,-00128.000000,+00096.000000
+              Normal   +00000.000000,+00000.000000,+00001.000000
+              TextureU +00001.000000,+00000.000000,+00000.000000
+@@ -182,7 +182,7 @@
+     Tag=Light
+     Region=(Zone=LevelInfo'MyLevel.LevelInfo0',iLeaf=4,ZoneNumber=1)
+     Location=(X=-480.000000,Z=220.000000)
+-    LightBrightness=176
++    LightBrightness=143
+     LightRadius=42
+     Name=StartLight
+ End Actor

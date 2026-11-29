@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "fresh_progress": [
+    "ChristmasWorld: HUB seals=0",
+    "CWFixture: CALENDAR PASS 20261218 DISPLAY 0",
+    "ChristmasWorld: ENTER aurora.summit",
+    "ChristmasWorld: WORLD objective=aurora.summit",
+    "ChristmasWorld: CLAIM aurora.summit seal.aurora.summit added=1 total=1",
+    "ChristmasWorld: HUB seals=1 return=aurora.summit",
+    "CWFixture: CALENDAR PASS 20261218 DISPLAY 1",
+    "ChristmasWorld: ENTER aurora.archive",
+    "ChristmasWorld: WORLD objective=aurora.archive",
+    "ChristmasWorld: CLAIM aurora.archive seal.aurora.archive added=1 total=2",
+    "ChristmasWorld: HUB seals=2 return=aurora.archive",
+    "CWFixture: CALENDAR PASS 20261218 DISPLAY 2",
+    "CWFixture: PASS HUB 2 aurora.archive"
+  ],
+  "reopened_progress": [
+    "ChristmasWorld: HUB seals=2",
+    "ChristmasWorld: ENTER aurora.summit",
+    "ChristmasWorld: WORLD objective=aurora.summit",
+    "ChristmasWorld: CLAIM aurora.summit seal.aurora.summit added=0 total=2",
+    "ChristmasWorld: HUB seals=2 return=aurora.summit",
+    "CWFixture: PASS HUB 2 aurora.summit"
+  ],
+  "seals": [
+    "seal.aurora.summit",
+    "seal.aurora.archive"
+  ],
+  "duplicate_preserved_save_bytes": true,
+  "reference_hashes": {
+    "Maps/JJ3-AuroraObservatory.unr": "340c307bdf56cc7d0eb7f336afdc579d56f5210ce26cf7bbb96aa7d81fe564e5",
+    "Textures/AuroraAtlas.utx": "ca567adc1fd45cfaaf751d42593e4ef200a255be0b4ab062475d39a0ad6212e7"
+  },
+  "vanilla": [
+    "ChristmasWorld: HUB seals=2",
+    "Opened viewport",
+    "Game engine initialized"
+  ],
+  "scope": "Native contact volumes and travel exercised by an isolated scripted pawn. Vanilla re-opened the same saved profile."
+}

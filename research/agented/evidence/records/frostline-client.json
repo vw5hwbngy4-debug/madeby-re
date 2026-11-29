@@ -1,0 +1,125 @@
+{
+  "map_sha256": "908055523aa0f3831d35cd63d3ba40bb9f6bcb3019cc98beae2cc79048b922bd",
+  "client_sha256": "03e2900bdc7848ad6b86d3171f19e25a8e395faafbd9ee4fd9f5c30f6a2d4dbe",
+  "clean_exit": true,
+  "completed": true,
+  "game_class": true,
+  "shots": {
+    "Switchyard": "04e55dd31ddc3e588074f542819107bcbf6e9ac6fde73619143383948ecfb375",
+    "Roofline": "24a613f83f82453b065a891775b0b073b8781fb41ced4b69cd63d8501c65335e",
+    "Conveyor": "246df7e588d615bee79d49be0f398d0b8853448b1ce8c4329062eda8998ba590",
+    "Cirque": "1d276a85614f6bc5b978cb208d23687e42f5498481a73a189d6a843db858959e"
+  },
+  "camera_readback": [
+    "Switchyard placed=True at=-2336.000000,-1315.000000,796.000000",
+    "Roofline placed=True at=1872.000000,-736.000000,436.000000",
+    "Conveyor placed=True at=-1568.000000,1290.000000,126.000000",
+    "Cirque placed=True at=2208.000000,560.000000,210.000000"
+  ],
+  "engine_warnings": [
+    "ScriptWarning: TO_GUIBaseMgr TO-OperationFrostline.TO_GUIBaseMgr0 (Function s_SWAT.TO_GUIBaseMgr.TOUI_Tool_AddTab:0083) Accessed None 'Root'",
+    "ScriptWarning: TO_GUIBaseMgr TO-OperationFrostline.TO_GUIBaseMgr0 (Function s_SWAT.TO_GUIBaseMgr.TOUI_Tool_AddTab:0083) Accessed None 'Root'",
+    "ScriptWarning: TO_GUIBaseMgr TO-OperationFrostline.TO_GUIBaseMgr0 (Function s_SWAT.TO_GUIBaseMgr.TOUI_Tool_AddTab:0083) Accessed None 'Root'"
+  ],
+  "traversal": [
+    "Frostline: FROSTLINE SPAWN_PAIRS 36 visible=0",
+    "Frostline: FROSTLINE SIGHT yard_4984uu=True depot_screen=True",
+    "Frostline: FROSTLINE ROUTE Yard floor=117 sweeps=104",
+    "Frostline: FROSTLINE ROUTE North floor=117 sweeps=104",
+    "Frostline: FROSTLINE ROUTE Roof floor=180 sweeps=160",
+    "Frostline: FROSTLINE ROUTE South floor=126 sweeps=112",
+    "Frostline: FROSTLINE TOTAL floors_failed=0 route_failed=0"
+  ],
+  "bot_hull": [
+    "pawns=6 extent=20.000000,20.000000,39.000000 tactical_waypoints=10"
+  ],
+  "tactical_waypoints": [
+    "YardNode02 tag=DepotYard at=-1872.000000,369.000000,56.000000",
+    "YardNode07 tag=YardTransfer at=404.000000,352.000000,56.000000",
+    "YardNode10 tag=SwitchYard at=1776.000000,418.000000,56.000000",
+    "NorthNode02 tag=DepotGallery at=-1680.000000,1272.000000,48.000000",
+    "NorthNode07 tag=GalleryTransfer at=442.000000,1272.000000,48.000000",
+    "NorthNode11 tag=SwitchGallery at=2064.000000,1374.000000,48.000000",
+    "RoofNode05 tag=DepotRoofLookout at=-1594.000000,-428.000000,272.000000",
+    "RoofNode13 tag=SwitchRoofLookout at=1108.000000,-429.000000,368.000000",
+    "WestAccessNode04 tag=DepotApproach at=-2920.000000,210.000000,56.000000",
+    "EastAccessNode01 tag=SwitchApproach at=3092.000000,530.000000,56.000000"
+  ],
+  "bots": {
+    "s_BotMCounterTerrorist0": {
+      "team": 0,
+      "samples": 21,
+      "max_travel_from_first": 5625,
+      "minimum_health": 20
+    },
+    "s_BotMCounterTerrorist10": {
+      "team": 1,
+      "samples": 30,
+      "max_travel_from_first": 2265,
+      "minimum_health": 75
+    },
+    "s_BotMCounterTerrorist1": {
+      "team": 0,
+      "samples": 30,
+      "max_travel_from_first": 4271,
+      "minimum_health": 83
+    },
+    "s_BotMCounterTerrorist2": {
+      "team": 1,
+      "samples": 30,
+      "max_travel_from_first": 412,
+      "minimum_health": 68
+    },
+    "s_BotMCounterTerrorist11": {
+      "team": 0,
+      "samples": 30,
+      "max_travel_from_first": 0,
+      "minimum_health": 100
+    },
+    "s_BotMCounterTerrorist3": {
+      "team": 1,
+      "samples": 20,
+      "max_travel_from_first": 343,
+      "minimum_health": 15
+    }
+  },
+  "native_network": {
+    "native_spatial": {
+      "zones": 3,
+      "surfaces": 520,
+      "nodes": 1415,
+      "lightmaps": 484,
+      "reachspecs": 676
+    },
+    "walk_edges": 323,
+    "starts_round_trip": 12,
+    "starts_total": 12,
+    "unattached_starts": [],
+    "route_nodes_round_trip": 88,
+    "route_nodes_total": 88,
+    "unattached_route_nodes": [],
+    "lanes": {
+      "Yard": {
+        "nodes": 14,
+        "reachable_walking_within_lane_from_first": 14,
+        "reachable_walking_within_lane_from_last": 14
+      },
+      "North": {
+        "nodes": 14,
+        "reachable_walking_within_lane_from_first": 3,
+        "reachable_walking_within_lane_from_last": 7
+      },
+      "Roof": {
+        "nodes": 21,
+        "reachable_walking_within_lane_from_first": 21,
+        "reachable_walking_within_lane_from_last": 21
+      },
+      "South": {
+        "nodes": 15,
+        "reachable_walking_within_lane_from_first": 1,
+        "reachable_walking_within_lane_from_last": 13
+      }
+    }
+  },
+  "mechanical_checks_pass": true
+}

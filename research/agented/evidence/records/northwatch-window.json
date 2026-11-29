@@ -1,0 +1,290 @@
+{
+  "status": "PASS",
+  "map_sha256": "ee32678ce8b8155578e737ddef68ea0220fe2248792e7cfe4baadb6852d6a644",
+  "fixture_spawn_xyz_uu": [
+    56,
+    5978,
+    1053
+  ],
+  "entry": "rail",
+  "input": "constant native W on final roof; one jump press at threshold, specified hold; no follow-up inputs",
+  "scope": "sample grid, conditioned on the fixture approach, not a continuous feasibility boundary or a human difficulty rating",
+  "samples": [
+    {
+      "requested_y_uu": 6365,
+      "hold_s": 0.045,
+      "takeoff_xyz_uu": [
+        536.347168,
+        6366.45752,
+        1109.7677
+      ],
+      "takeoff_speed_uu_s": 320.898438,
+      "endpoint": "MISS",
+      "contact_xyz_uu": [
+        536.347168,
+        6583.886719,
+        1028.108398
+      ],
+      "apex_above_takeoff_uu": 109.383301,
+      "entry_xyz_uu": [
+        536.347168,
+        6364.853027,
+        1107.667725
+      ],
+      "entry_speed_uu_s": 441.908905
+    },
+    {
+      "requested_y_uu": 6380,
+      "hold_s": 0.045,
+      "takeoff_xyz_uu": [
+        536.368286,
+        6381.029785,
+        1110.800049
+      ],
+      "takeoff_speed_uu_s": 326.171875,
+      "endpoint": "MISS",
+      "contact_xyz_uu": [
+        536.368286,
+        6591.805664,
+        1029.124756
+      ],
+      "apex_above_takeoff_uu": 104.956055,
+      "entry_xyz_uu": [
+        536.368286,
+        6364.853027,
+        1107.667725
+      ],
+      "entry_speed_uu_s": 441.908905
+    },
+    {
+      "requested_y_uu": 6392,
+      "hold_s": 0.045,
+      "takeoff_xyz_uu": [
+        536.347168,
+        6392.527832,
+        1110.800049
+      ],
+      "takeoff_speed_uu_s": 330.273438,
+      "endpoint": "GRAB",
+      "contact_xyz_uu": [
+        546.216858,
+        6604.260254,
+        1163.84375
+      ],
+      "apex_above_takeoff_uu": 109.383301,
+      "entry_xyz_uu": [
+        536.347168,
+        6364.853027,
+        1107.667725
+      ],
+      "entry_speed_uu_s": 441.908905
+    },
+    {
+      "requested_y_uu": 6404,
+      "hold_s": 0.045,
+      "takeoff_xyz_uu": [
+        536.347168,
+        6404.169434,
+        1110.800049
+      ],
+      "takeoff_speed_uu_s": 334.375,
+      "endpoint": "GRAB",
+      "contact_xyz_uu": [
+        545.889526,
+        6604.259766,
+        1174.921509
+      ],
+      "apex_above_takeoff_uu": 107.169678,
+      "entry_xyz_uu": [
+        536.347168,
+        6364.853027,
+        1107.667725
+      ],
+      "entry_speed_uu_s": 441.908905
+    },
+    {
+      "requested_y_uu": 6365,
+      "hold_s": 0.25,
+      "takeoff_xyz_uu": [
+        536.347168,
+        6366.428711,
+        1109.770752
+      ],
+      "takeoff_speed_uu_s": 320.605469,
+      "endpoint": "GRAB",
+      "contact_xyz_uu": [
+        540.011658,
+        6604.262695,
+        1174.914307
+      ],
+      "apex_above_takeoff_uu": 195.235718,
+      "entry_xyz_uu": [
+        536.347168,
+        6364.825684,
+        1107.670776
+      ],
+      "entry_speed_uu_s": 442.128479
+    },
+    {
+      "requested_y_uu": 6380,
+      "hold_s": 0.25,
+      "takeoff_xyz_uu": [
+        536.347168,
+        6381.029785,
+        1110.800049
+      ],
+      "takeoff_speed_uu_s": 326.171875,
+      "endpoint": "LAND",
+      "contact_xyz_uu": [
+        536.347168,
+        6609.357422,
+        1229.294189
+      ],
+      "apex_above_takeoff_uu": 210.747559,
+      "entry_xyz_uu": [
+        536.347168,
+        6364.853027,
+        1107.667725
+      ],
+      "entry_speed_uu_s": 441.908905
+    },
+    {
+      "requested_y_uu": 6392,
+      "hold_s": 0.25,
+      "takeoff_xyz_uu": [
+        536.347168,
+        6392.527832,
+        1110.800049
+      ],
+      "takeoff_speed_uu_s": 330.273438,
+      "endpoint": "LAND",
+      "contact_xyz_uu": [
+        536.347168,
+        6624.384277,
+        1229.294556
+      ],
+      "apex_above_takeoff_uu": 211.377075,
+      "entry_xyz_uu": [
+        536.347168,
+        6364.853027,
+        1107.667725
+      ],
+      "entry_speed_uu_s": 441.908905
+    },
+    {
+      "requested_y_uu": 6404,
+      "hold_s": 0.25,
+      "takeoff_xyz_uu": [
+        536.403076,
+        6404.169434,
+        1110.800049
+      ],
+      "takeoff_speed_uu_s": 334.375,
+      "endpoint": "LAND",
+      "contact_xyz_uu": [
+        536.403076,
+        6636.671387,
+        1229.283081
+      ],
+      "apex_above_takeoff_uu": 209.443237,
+      "entry_xyz_uu": [
+        536.403076,
+        6364.853027,
+        1107.667725
+      ],
+      "entry_speed_uu_s": 441.908905
+    },
+    {
+      "requested_y_uu": 6365,
+      "hold_s": 2.0,
+      "takeoff_xyz_uu": [
+        536.347168,
+        6366.021973,
+        1109.765747
+      ],
+      "takeoff_speed_uu_s": 320.898438,
+      "endpoint": "LAND",
+      "contact_xyz_uu": [
+        536.347168,
+        6609.327637,
+        1231.800049
+      ],
+      "apex_above_takeoff_uu": 223.009644,
+      "entry_xyz_uu": [
+        536.347168,
+        6364.41748,
+        1107.665771
+      ],
+      "entry_speed_uu_s": 441.415894
+    },
+    {
+      "requested_y_uu": 6380,
+      "hold_s": 2.0,
+      "takeoff_xyz_uu": [
+        536.364014,
+        6381.029785,
+        1110.800049
+      ],
+      "takeoff_speed_uu_s": 326.171875,
+      "endpoint": "LAND",
+      "contact_xyz_uu": [
+        536.364014,
+        6625.089844,
+        1229.333008
+      ],
+      "apex_above_takeoff_uu": 223.009644,
+      "entry_xyz_uu": [
+        536.364014,
+        6364.853027,
+        1107.667725
+      ],
+      "entry_speed_uu_s": 441.908905
+    },
+    {
+      "requested_y_uu": 6392,
+      "hold_s": 2.0,
+      "takeoff_xyz_uu": [
+        536.347168,
+        6392.527832,
+        1110.800049
+      ],
+      "takeoff_speed_uu_s": 330.273438,
+      "endpoint": "LAND",
+      "contact_xyz_uu": [
+        536.347168,
+        6639.676758,
+        1229.330688
+      ],
+      "apex_above_takeoff_uu": 223.009644,
+      "entry_xyz_uu": [
+        536.347168,
+        6364.853027,
+        1107.667725
+      ],
+      "entry_speed_uu_s": 441.908905
+    },
+    {
+      "requested_y_uu": 6404,
+      "hold_s": 2.0,
+      "takeoff_xyz_uu": [
+        536.347168,
+        6404.983398,
+        1110.800049
+      ],
+      "takeoff_speed_uu_s": 333.496094,
+      "endpoint": "LAND",
+      "contact_xyz_uu": [
+        536.347168,
+        6648.447754,
+        1247.283813
+      ],
+      "apex_above_takeoff_uu": 223.009644,
+      "entry_xyz_uu": [
+        536.347168,
+        6364.175293,
+        1107.675659
+      ],
+      "entry_speed_uu_s": 441.749207
+    }
+  ]
+}

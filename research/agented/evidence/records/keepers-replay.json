@@ -1,0 +1,11 @@
+{
+  "authored_and_saved_snapshots_match": true,
+  "actor_count": 237,
+  "face_count": 1382,
+  "binary_matches_reference": false,
+  "client": {
+    "route_pass": true,
+    "shots": 5,
+    "map_sha256": "1be3d13dfd10d6627eb87bf3eb25f1f16c4754423f42bf87edad37266654ff2c"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "sha256": "908055523aa0f3831d35cd63d3ba40bb9f6bcb3019cc98beae2cc79048b922bd",
+  "authored_actor_ids_verified": 248,
+  "authored_face_ids_materials_and_uvs_verified": 658,
+  "native_spatial": {
+    "zones": 3,
+    "surfaces": 520,
+    "nodes": 1415,
+    "lightmaps": 484,
+    "reachspecs": 676
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "version": "0.1",
+  "public_files": [
+    {
+      "file": "evidence/records/spawnmap-runtime.json",
+      "sha256": "4c4942c6d71559bcc0da57e948c11d777fc47c0c22da07617de5aa0faed30a37",
+      "transformation": "original JSON",
+      "original_sha256": [
+        "4c4942c6d71559bcc0da57e948c11d777fc47c0c22da07617de5aa0faed30a37"
+      ]
+    },
+    {
+      "file": "evidence/records/spawnmap-provenance.json",
+      "sha256": "4281fe834217cc765c2429dc03697bd6077cc49f6f173699fe78da28ef29fb8a",
+      "transformation": "original JSON",
+      "original_sha256": [
+        "4281fe834217cc765c2429dc03697bd6077cc49f6f173699fe78da28ef29fb8a"
+      ]
+    },
+    {
+      "file": "evidence/records/to-canary.txt",
+      "sha256": "c48e07ecf9a9bf43f1c45686d4c5954333bbd3a98cd61f7b3810cb87f71f6ff7",
+      "transformation": "selected original lines",
+      "original_sha256": [
+        "415cf9cf4932bb72ffa1bee3daadaa9a47bfefa83b77ec25d1005b50243bde92"
+      ]
+    },
+    {
+      "file": "evidence/records/relay-replay.json",
+      "sha256": "5a1d0ed48f581dd9629d2e1fa0fcfa47f9d665d703f59abb1b8e91065e4626d1",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "0b373cd3be8a47a4771c2b0c8d432ef314666ce2b2761bb51fffc25cce0064cd"
+      ]
+    },
+    {
+      "file": "evidence/records/relay-editor.txt",
+      "sha256": "e6e2d8cab82d97fc93c087453d40b34298aa1fd3aaae1ca9b492608b8f64e8ea",
+      "transformation": "selected original lines with local paths removed",
+      "original_sha256": [
+        "9fe1de4c375e5897297501a945f1bf3f9be3154e3d35e599b73922014a653b81"
+      ]
+    },
+    {
+      "file": "evidence/records/relay-typed.json",
+      "sha256": "36b902fbeee406b4c6ef7c5b4c497e3d7717594970881bedaba280c6245f81c2",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "6856e553724991d366ba0eb5a4260b86ec7666736a85a10b18095b9c7fe228a5"
+      ]
+    },
+    {
+      "file": "evidence/records/relay-typed.diff",
+      "sha256": "24409f9c1bd81e9c04b7da654132ffea46b157d27fac7271db50be6d0596f2d0",
+      "transformation": "unmodified original",
+      "original_sha256": [
+        "24409f9c1bd81e9c04b7da654132ffea46b157d27fac7271db50be6d0596f2d0"
+      ]
+    },
+    {
+      "file": "evidence/records/aurora-technical.json",
+      "sha256": "55122521b6f4760e786fa5a870cce43df4e5b00245494b89b66f9f282535d39d",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "bc9ed5bfb49fccdbd81be70fbad8f25c54ab59a3dab326ca607e9bff4015cc02"
+      ]
+    },
+    {
+      "file": "evidence/records/aurora-gameplay.json",
+      "sha256": "c74a3e5e18f301175a2ca2c59eeee191a5c6db969dd218fa2c4be5bea2a71d06",
+      "transformation": "original JSON",
+      "original_sha256": [
+        "c74a3e5e18f301175a2ca2c59eeee191a5c6db969dd218fa2c4be5bea2a71d06"
+      ]
+    },
+    {
+      "file": "evidence/records/frostline-build.json",
+      "sha256": "24f38722b957bcc97cf20674d45fabed9a849d8c880d221d16565a8f02003277",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "e6cab211ba8aef1467801cc907725a40c3e9dcac0bb4e208065d91c472a1bb5c"
+      ]
+    },
+    {
+      "file": "evidence/records/frostline-client.json",
+      "sha256": "3ae97c4f1d1032b23d53287f8a12a1089b725eafad496978f13b859c484ce0f1",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "5147c611497460d621de3040ad6ba4dcff3ceb9bf8dd47b77be24c54948db29b"
+      ]
+    },
+    {
+      "file": "evidence/records/frostline-timing.json",
+      "sha256": "a5c8be9895f679355532d30e097c4f4d0feabdf1453c91886dcb5c50b9309a95",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "3d4f28ab8a6140a03847565324d007b88b551099fd1bfa03a2ed8d5358ccca82"
+      ]
+    },
+    {
+      "file": "evidence/records/frostline-ucc.txt",
+      "sha256": "fff8b4c4b501d8ea536f99203e135c96a9f3d6eaa8940e110ec3b4dcd2d416b9",
+      "transformation": "selected original lines with local paths removed",
+      "original_sha256": [
+        "9e43f7123d47e1319058f24ea4c77f67235ca18b46b54db086db396419684460"
+      ]
+    },
+    {
+      "file": "evidence/records/keepers-reference.json",
+      "sha256": "42b0c979cdac40bf286f3335cc98a385f2bafd817351ee0c8ed75dbd13ce52a7",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "a5acb7aafdc4cb79eef6da231a2e753321e1814b950a93587d05bca694d864d5"
+      ]
+    },
+    {
+      "file": "evidence/records/keepers-trial.json",
+      "sha256": "a47c6bc7e91d52391caf6ee1746e4b912ade74f1f1609b61a2523589e39ad339",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "4dfa69d61dd93b88f6bda5d995a50930f86afa977f99e6e766924d78748afec5"
+      ]
+    },
+    {
+      "file": "evidence/records/keepers-replay.json",
+      "sha256": "1236894fcf29ef317ac046cf58a8301f3ca2a3e29970b44dbe658a7d77cdb347",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "6fec40f3f6c4a7b0876231f1cba8ea81486f44d89fce9694253c4325bd587977"
+      ]
+    },
+    {
+      "file": "evidence/records/keepers-client.json",
+      "sha256": "8aa735a39fa564bbce5d1f21e5d1172d5884b093f0d2364566f9153dbc8ed66b",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "de2adf8004b439e6a9e11ec6e931431aa383fa221488a22fbcbe51866db0c0fe"
+      ]
+    },
+    {
+      "file": "evidence/figures/keepers-flat-living.png",
+      "sha256": "6ec73a4d1ccd0293ea1be32f16d198bd8669b4ba776dfc613c4c54858b6ab5fd",
+      "transformation": "unmodified original",
+      "original_sha256": [
+        "6ec73a4d1ccd0293ea1be32f16d198bd8669b4ba776dfc613c4c54858b6ab5fd"
+      ]
+    },
+    {
+      "file": "evidence/figures/aurora-courtyard.png",
+      "sha256": "252d7f7c7a99d9727b01df15c5323fd4d52ec585eed3a2839f93b77ae1c20c30",
+      "transformation": "unmodified original",
+      "original_sha256": [
+        "252d7f7c7a99d9727b01df15c5323fd4d52ec585eed3a2839f93b77ae1c20c30"
+      ]
+    },
+    {
+      "file": "evidence/figures/aurora-glacier.png",
+      "sha256": "0bd0c2d7cb643e4d649980ceedc613de5f7682a76ee9f012fdafac06a066cd25",
+      "transformation": "unmodified original",
+      "original_sha256": [
+        "0bd0c2d7cb643e4d649980ceedc613de5f7682a76ee9f012fdafac06a066cd25"
+      ]
+    },
+    {
+      "file": "evidence/figures/frostline-switchyard.png",
+      "sha256": "04e55dd31ddc3e588074f542819107bcbf6e9ac6fde73619143383948ecfb375",
+      "transformation": "unmodified original",
+      "original_sha256": [
+        "04e55dd31ddc3e588074f542819107bcbf6e9ac6fde73619143383948ecfb375"
+      ]
+    },
+    {
+      "file": "evidence/records/rotor-ascending.json",
+      "sha256": "0a52ca937591430ceea9c2a9126d83e9d16e9e3009355de1ac9beb0c863e7a62",
+      "transformation": "original JSON",
+      "original_sha256": [
+        "0a52ca937591430ceea9c2a9126d83e9d16e9e3009355de1ac9beb0c863e7a62"
+      ]
+    },
+    {
+      "file": "evidence/records/rotor-descending.json",
+      "sha256": "235bbbdecbdcf213f58f30e158f1a235feac106365b9e1e9c7615ecd12a56918",
+      "transformation": "original JSON",
+      "original_sha256": [
+        "235bbbdecbdcf213f58f30e158f1a235feac106365b9e1e9c7615ecd12a56918"
+      ]
+    },
+    {
+      "file": "evidence/records/northwatch-crown.json",
+      "sha256": "7e2d78bde990de75aebe639944241dfc3f613f591398afd9d3ab7417218424b6",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "6b52a7fd6b7363f08c06e3d41151307d6a78630dc3248ed8fa629b850e0af1ad"
+      ]
+    },
+    {
+      "file": "evidence/records/northwatch-window.json",
+      "sha256": "f5bb32ece4d9c8e3bd48088260c1e7869973a305efc1b8c736263855cf0523ac",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "fb80c1a404692d43d96b3a42f1f523489822edb5125a210309ecf6f32fe3f400"
+      ]
+    },
+    {
+      "file": "evidence/records/northwatch-crown.txt",
+      "sha256": "9dff1e29990d54eea295ddccebd5420f97483ca98391e1e4b52b05a2b52c5ae2",
+      "transformation": "selected original lines",
+      "original_sha256": [
+        "a441468eb07ed1bda27a6d2324820f442c34fce32feb794c5aae766aad586ac9"
+      ]
+    },
+    {
+      "file": "evidence/records/northwatch-direct.txt",
+      "sha256": "43768a695470edb8bf263ec5cf6e7652bb16cd4b78b0ef5061e568712cc569ae",
+      "transformation": "selected original lines",
+      "original_sha256": [
+        "fb7914add3658d45fbe0bce6e7ed1016e9d99682d7c278d88189f5f7c207c4f7",
+        "21192f54d82afa42b3341370190554bd5f145770f5830eb2b29b14f1727dd44a"
+      ]
+    },
+    {
+      "file": "evidence/records/solstice-build.json",
+      "sha256": "4b9f3f41893cc1b5d10dc9fefefd80f46b9fbe8383eb9afdbeacdda62eed077a",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "aa7be7e54c37c774d3744d34be71649199d508b020b64eee4fee449c9f0d2064"
+      ]
+    },
+    {
+      "file": "evidence/records/solstice-travel.json",
+      "sha256": "d2b64249f64b8a91a191e2ce54b63d553c4c4bc4a630668323b9fc345639afa8",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "bc9d9527f300ef6e93648e40aed69e0320911a934eed357f9684820744932ba4"
+      ]
+    },
+    {
+      "file": "evidence/records/jazz-network.json",
+      "sha256": "e3e5a827f1ae7bd7a4f9d3d602b64838e76217099d5501feca0483bc6cbf7045",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "07bd96c7302a8e54f655410565689d62a35edc281f646cfa186902a24e13634f"
+      ]
+    },
+    {
+      "file": "evidence/records/jazz-duel.json",
+      "sha256": "e69a72a1f9d9dedbe91d3a800b7a51165b576a6fadba37cc22e70dd29a515576",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "06a356b5e8df6e566618be18b7924bcaa781238e8d0b3a980ead20f15258ba57"
+      ]
+    },
+    {
+      "file": "evidence/records/jazz-snow.json",
+      "sha256": "568abd74c2472f483ea62dfbe319163859c400a7c279c13348bc2fbb5015c26a",
+      "transformation": "selected or sanitized JSON",
+      "original_sha256": [
+        "46c766bc6974cb9d6277c67f10f415e689b13ac3c13b90838d40f2ef7e84c0cf"
+      ]
+    },
+    {
+      "file": "evidence/records/jazz-network.txt",
+      "sha256": "ba4edda12bf7f426dc8eb91d7c6d7c9f0a26d8ded5c75a9d64259ee4eb750754",
+      "transformation": "selected original lines",
+      "original_sha256": [
+        "a81fcb911b60f20012459e90b5d569170e0113a34bbf4f369859ae732468a45e"
+      ]
+    },
+    {
+      "file": "evidence/figures/agented-four-environments.png",
+      "sha256": "4f7a5e5f3bdfd6f1b627258b0905c4a76ea632f14cc072571ee56f270d2442a5",
+      "transformation": "Labeled plate of four original client captures, resized without cropping",
+      "original_sha256": [
+        "252d7f7c7a99d9727b01df15c5323fd4d52ec585eed3a2839f93b77ae1c20c30",
+        "0bd0c2d7cb643e4d649980ceedc613de5f7682a76ee9f012fdafac06a066cd25",
+        "04e55dd31ddc3e588074f542819107bcbf6e9ac6fde73619143383948ecfb375",
+        "6ec73a4d1ccd0293ea1be32f16d198bd8669b4ba776dfc613c4c54858b6ab5fd"
+      ]
+    }
+  ],
+  "retained_artifacts": [
+    {
+      "artifact": "TO-GPT-SuzhouCanal-GraffitiFruit-v3.unr",
+      "context": "TO-GPT-SuzhouCanal-GraffitiFruit-v3.unr",
+      "bytes": 2747210,
+      "sha256": "dd9530c3beffbec46435b9d53070b87488a4eb075311bfd69ebcb99ec782be93"
+    },
+    {
+      "artifact": "TO-CodexCanary-GUI.unr",
+      "context": "trainstation-roundtrip-001",
+      "bytes": 187025,
+      "sha256": "6753c5d6f3b926161c5de39f56880ba55edb55c274230245bddcadf782f6c191"
+    },
+    {
+      "artifact": "JJ3-RelayChamber.unr",
+      "context": "jazz-replay-xi9qrn_q",
+      "bytes": 8616,
+      "sha256": "4f8a27f17224ac90c84302e309cc6e22ab5fba0601d627e91aef3daebacebbe5"
+    },
+    {
+      "artifact": "JJ3-AgentEdProbe.unr",
+      "context": "jazz-replay-xi9qrn_q",
+      "bytes": 11053,
+      "sha256": "d1a8025fa45e21a2f0e9de7a7f4069e7c889286aad524de748c2596b4b1768f0"
+    },
+    {
+      "artifact": "JJ3-AgentEdExact.unr",
+      "context": "jazz-exact-i6etm6zz",
+      "bytes": 7876,
+      "sha256": "02e2511045e9623123d165bd4c666e5dabab531befbf8c726e8f4996843a02b1"
+    },
+    {
+      "artifact": "JJ3-AuroraObservatory.unr",
+      "context": "aurora-ln9_4uq3",
+      "bytes": 419408,
+      "sha256": "340c307bdf56cc7d0eb7f336afdc579d56f5210ce26cf7bbb96aa7d81fe564e5"
+    },
+    {
+      "artifact": "AuroraAtlas.utx",
+      "context": "aurora-ln9_4uq3",
+      "bytes": 297050,
+      "sha256": "ca567adc1fd45cfaaf751d42593e4ef200a255be0b4ab062475d39a0ad6212e7"
+    },
+    {
+      "artifact": "TO-OperationFrostline.unr",
+      "context": "frostline",
+      "bytes": 466715,
+      "sha256": "908055523aa0f3831d35cd63d3ba40bb9f6bcb3019cc98beae2cc79048b922bd"
+    },
+    {
+      "artifact": "TO-KeepersFlat.unr",
+      "context": "keepers-flat",
+      "bytes": 678858,
+      "sha256": "d7a7bd7d8c396d1ea6a7dd931c56ff99a36ee3f26020719a3b39b9944bd9d22b"
+    },
+    {
+      "artifact": "KeepersFlat.utx",
+      "context": "keepers-flat",
+      "bytes": 683165,
+      "sha256": "cd1e3f76e4531f75a1989ab3b5f5f1db3ec90368c57180936e05d2735a270818"
+    },
+    {
+      "artifact": "XW-Northwatch.unr",
+      "context": "northwatch-flow-x31k_bqi",
+      "bytes": 1417999,
+      "sha256": "ee32678ce8b8155578e737ddef68ea0220fe2248792e7cfe4baadb6852d6a644"
+    },
+    {
+      "artifact": "CW-SolsticeStation.unr",
+      "context": "christmas-world-bkm74y90",
+      "bytes": 331390,
+      "sha256": "9348cfebb50df00a271bfbc84fe87f15ab039fcdd40a04c98deb8df74048b686"
+    },
+    {
+      "artifact": "XW-Northwatch.unr",
+      "context": "northwatch-flow-10t5c87l",
+      "bytes": 2466597,
+      "sha256": "14956a47f58b0805c8b3dbf760b1be3dcb7722b6f973389a2143a3b504a26eb4"
+    },
+    {
+      "artifact": "XW-Northwatch.unr",
+      "context": "northwatch-flow-xer13usp",
+      "bytes": 2478649,
+      "sha256": "2c821116f589b7ba8718ce7830ece87cb8612f7accd619d05d50c1c59005ed6d"
+    },
+    {
+      "artifact": "XW-Northwatch.unr",
+      "context": "northwatch-flow-y9_dbk3p",
+      "bytes": 2614787,
+      "sha256": "d572113cf5adafa60bfc641265c01f094ebb737305b14bb260e0dde875ae4a91"
+    }
+  ],
+  "published": "2026-11-29"
+}

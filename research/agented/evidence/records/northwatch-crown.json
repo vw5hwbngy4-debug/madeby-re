@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "route": "continuous native turning bridge, rail, and beacon jump from the roof departure",
+  "direct_attempts": "one held jump from each departure with that support disabled",
+  "dimensions": {
+    "bridge_gap_uu": 695.0,
+    "rail_gap_uu": 418.21,
+    "beacon_gap_uu": 155.0,
+    "beacon_rise_uu": 121.0,
+    "beacon_landing_width_uu": 94.0
+  }
+}

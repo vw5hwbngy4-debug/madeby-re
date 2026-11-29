@@ -1,0 +1,399 @@
+{
+  "client_sha256": "03e2900bdc7848ad6b86d3171f19e25a8e395faafbd9ee4fd9f5c30f6a2d4dbe",
+  "stock_client_sha256": "03e2900bdc7848ad6b86d3171f19e25a8e395faafbd9ee4fd9f5c30f6a2d4dbe",
+  "frostline_sha256": "908055523aa0f3831d35cd63d3ba40bb9f6bcb3019cc98beae2cc79048b922bd",
+  "runs": {
+    "stock": {
+      "ini_speed_before": 1.0,
+      "ini_speed_after": 1.0,
+      "world_s_per_wall_s_before": 1.093,
+      "world_s_per_wall_s_after": 1.099,
+      "samples": {
+        "1": {
+          "wall_s": 11.995341899979394,
+          "world_s": 0.500551,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "2": {
+          "wall_s": 12.444327100005466,
+          "world_s": 1.003791,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "3": {
+          "wall_s": 12.900932999968063,
+          "world_s": 1.500793,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "4": {
+          "wall_s": 13.351829899998847,
+          "world_s": 2.001293,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "5": {
+          "wall_s": 13.816327499982435,
+          "world_s": 2.503581,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "6": {
+          "wall_s": 14.266114099998958,
+          "world_s": 3.0022,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "7": {
+          "wall_s": 14.723013799986802,
+          "world_s": 3.503915,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "8": {
+          "wall_s": 15.167929999995977,
+          "world_s": 4.000144,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "9": {
+          "wall_s": 15.627440400014166,
+          "world_s": 4.501817,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "10": {
+          "wall_s": 16.082666800008155,
+          "world_s": 5.002261,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "11": {
+          "wall_s": 16.537490999966394,
+          "world_s": 5.500865,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "12": {
+          "wall_s": 16.988121500005946,
+          "world_s": 6.000628,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "13": {
+          "wall_s": 17.455126199987717,
+          "world_s": 6.504945,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "14": {
+          "wall_s": 17.90941899997415,
+          "world_s": 7.004835,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "15": {
+          "wall_s": 18.356996099988464,
+          "world_s": 7.500728,
+          "speed": 1.0,
+          "dilation": 1.1
+        }
+      }
+    },
+    "frostline_before": {
+      "ini_speed_before": 2.0,
+      "ini_speed_after": 2.0,
+      "world_s_per_wall_s_before": 2.187,
+      "world_s_per_wall_s_after": 2.189,
+      "samples": {
+        "1": {
+          "wall_s": 4.181926699995529,
+          "world_s": 0.501408,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "2": {
+          "wall_s": 4.408572200045455,
+          "world_s": 1.002162,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "3": {
+          "wall_s": 4.636339800024871,
+          "world_s": 1.500645,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "4": {
+          "wall_s": 4.866675600002054,
+          "world_s": 2.005681,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "5": {
+          "wall_s": 5.095945200009737,
+          "world_s": 2.505379,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "6": {
+          "wall_s": 5.316259200044442,
+          "world_s": 3.006589,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "7": {
+          "wall_s": 5.544807800033595,
+          "world_s": 3.505697,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "8": {
+          "wall_s": 5.7720980000449345,
+          "world_s": 4.003117,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "9": {
+          "wall_s": 6.0053215000079945,
+          "world_s": 4.504112,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "10": {
+          "wall_s": 6.224211600027047,
+          "world_s": 5.003841,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "11": {
+          "wall_s": 6.453472500026692,
+          "world_s": 5.503642,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "12": {
+          "wall_s": 6.686599800013937,
+          "world_s": 6.004911,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "13": {
+          "wall_s": 6.911281900014728,
+          "world_s": 6.499969,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "14": {
+          "wall_s": 7.142894999997225,
+          "world_s": 7.00372,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "15": {
+          "wall_s": 7.36688879999565,
+          "world_s": 7.500642,
+          "speed": 2.0,
+          "dilation": 2.2
+        }
+      }
+    },
+    "frostline_after": {
+      "ini_speed_before": 1.0,
+      "ini_speed_after": 1.0,
+      "world_s_per_wall_s_before": 1.107,
+      "world_s_per_wall_s_after": 1.1,
+      "samples": {
+        "1": {
+          "wall_s": 4.800722600019071,
+          "world_s": 0.502261,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "2": {
+          "wall_s": 5.256645900022704,
+          "world_s": 1.002825,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "3": {
+          "wall_s": 5.704260400030762,
+          "world_s": 1.500854,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "4": {
+          "wall_s": 6.157947700005025,
+          "world_s": 2.000251,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "5": {
+          "wall_s": 6.61249010002939,
+          "world_s": 2.503167,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "6": {
+          "wall_s": 7.070472799998242,
+          "world_s": 3.002143,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "7": {
+          "wall_s": 7.524414800049271,
+          "world_s": 3.500042,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "8": {
+          "wall_s": 7.97666320001008,
+          "world_s": 4.001365,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "9": {
+          "wall_s": 8.43538720003562,
+          "world_s": 4.503501,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "10": {
+          "wall_s": 8.883935599995311,
+          "world_s": 5.000642,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "11": {
+          "wall_s": 9.342290400003549,
+          "world_s": 5.501989,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "12": {
+          "wall_s": 9.803054200019687,
+          "world_s": 6.002837,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "13": {
+          "wall_s": 10.252117500000168,
+          "world_s": 6.500368,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "14": {
+          "wall_s": 10.708217500010505,
+          "world_s": 7.001233,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "15": {
+          "wall_s": 11.157978200004436,
+          "world_s": 7.503352,
+          "speed": 1.0,
+          "dilation": 1.1
+        }
+      }
+    },
+    "slomo_reproduction": {
+      "ini_speed_before": 1.0,
+      "ini_speed_after": 2.0,
+      "world_s_per_wall_s_before": 1.097,
+      "world_s_per_wall_s_after": 2.2,
+      "samples": {
+        "1": {
+          "wall_s": 4.978494899987709,
+          "world_s": 0.502057,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "2": {
+          "wall_s": 5.428391100023873,
+          "world_s": 0.999969,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "3": {
+          "wall_s": 5.88301530003082,
+          "world_s": 1.500257,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "4": {
+          "wall_s": 6.337885199987795,
+          "world_s": 2.000019,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "5": {
+          "wall_s": 6.79846700001508,
+          "world_s": 2.502961,
+          "speed": 1.0,
+          "dilation": 1.1
+        },
+        "6": {
+          "wall_s": 7.020465600013267,
+          "world_s": 3.00102,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "7": {
+          "wall_s": 7.246642199985217,
+          "world_s": 3.503622,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "8": {
+          "wall_s": 7.477996000030544,
+          "world_s": 4.002584,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "9": {
+          "wall_s": 7.707531700027175,
+          "world_s": 4.50047,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "10": {
+          "wall_s": 7.931984100025147,
+          "world_s": 5.003929,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "11": {
+          "wall_s": 8.156161100021563,
+          "world_s": 5.505838,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "12": {
+          "wall_s": 8.378896599984728,
+          "world_s": 6.000125,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "13": {
+          "wall_s": 8.610751600004733,
+          "world_s": 6.50587,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "14": {
+          "wall_s": 8.83861939999042,
+          "world_s": 7.005673,
+          "speed": 2.0,
+          "dilation": 2.2
+        },
+        "15": {
+          "wall_s": 9.067318400018848,
+          "world_s": 7.507318,
+          "speed": 2.0,
+          "dilation": 2.2
+        }
+      }
+    }
+  }
+}

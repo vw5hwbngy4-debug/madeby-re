@@ -1,0 +1,17 @@
+{
+  "sha256": "9348cfebb50df00a271bfbc84fe87f15ab039fcdd40a04c98deb8df74048b686",
+  "hub_native": {
+    "MAP\tBRUSHES": 81,
+    "MAP\tZONES": 2,
+    "BSP\tPOLYS": 504,
+    "BSP\tNODES": 1576
+  },
+  "faces": 550,
+  "campaign": "c02d27e7cf65e333be7a26a6144efba2649661754d176171491862d9d9748c0e",
+  "atlas": "8c5e4e5dc2122d3b5af32121cc6f660f75e735ef0ebfe6156595d4399e6ace14",
+  "reference": {
+    "Maps/JJ3-AuroraObservatory.unr": "340c307bdf56cc7d0eb7f336afdc579d56f5210ce26cf7bbb96aa7d81fe564e5",
+    "Textures/AuroraAtlas.utx": "ca567adc1fd45cfaaf751d42593e4ef200a255be0b4ab062475d39a0ad6212e7"
+  },
+  "source_files_verified": 122
+}

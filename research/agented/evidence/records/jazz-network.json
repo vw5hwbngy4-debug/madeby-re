@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "map_sha256": "14956a47f58b0805c8b3dbf760b1be3dcb7722b6f973389a2143a3b504a26eb4",
+  "battle": {
+    "address": "loopback",
+    "players": [
+      [
+        "SquareP1",
+        "CalyGame.PlayerJazz",
+        "Jazz3.Jazz",
+        "Jazz3.jazz_green_bb",
+        "0.000000,-1024.000000,53.000000"
+      ],
+      [
+        "SquareP2",
+        "CalyGame.PlayerJazz",
+        "Jazz3.Jazz",
+        "Jazz3.jazz_red_bb",
+        "107.000000,1295.000000,49.000000"
+      ]
+    ]
+  }
+}

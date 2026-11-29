@@ -1,0 +1,45 @@
+{
+  "map_sha256": "340c307bdf56cc7d0eb7f336afdc579d56f5210ce26cf7bbb96aa7d81fe564e5",
+  "atlas_sha256": "ca567adc1fd45cfaaf751d42593e4ef200a255be0b4ab062475d39a0ad6212e7",
+  "native_draft": {
+    "MAP\tBRUSHES": 97,
+    "MAP\tZONES": 2,
+    "BSP\tPOLYS": 611,
+    "BSP\tNODES": 1805
+  },
+  "native_reloaded": {
+    "MAP\tBRUSHES": 97,
+    "MAP\tZONES": 2,
+    "BSP\tPOLYS": 610,
+    "BSP\tNODES": 1846
+  },
+  "actors": {
+    "LevelInfo": 1,
+    "Brush": 98,
+    "SkyZoneInfo": 1,
+    "Light": 28,
+    "JazzCoin": 21,
+    "Trigger": 2,
+    "JazzCoin10": 1,
+    "PlayerStart": 1,
+    "Turtle1": 2,
+    "HealthCarrot": 2,
+    "PathNode": 8,
+    "InventorySpot": 24
+  },
+  "material_faces": {
+    "aurora.snow": 115,
+    "aurora.sky": 15,
+    "aurora.ice": 26,
+    "aurora.frost": 127,
+    "aurora.rock": 126,
+    "aurora.trim": 96,
+    "aurora.metal": 117,
+    "aurora.glass": 68,
+    "aurora.lamp": 36,
+    "aurora.route": 6
+  },
+  "authored_faces": 732,
+  "exact_typed_delta": true,
+  "protected_source_files": 120
+}

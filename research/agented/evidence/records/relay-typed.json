@@ -1,0 +1,19 @@
+{
+  "original": "4f8a27f17224ac90c84302e309cc6e22ab5fba0601d627e91aef3daebacebbe5",
+  "edited": "02e2511045e9623123d165bd4c666e5dabab531befbf8c726e8f4996843a02b1",
+  "texture_package": "828988773df8c39c0e472013412a77f8783761f268eed1ee276c3b9cd9295e4b",
+  "native_before": {
+    "MAP\tBRUSHES": 2,
+    "MAP\tZONES": 1,
+    "BSP\tPOLYS": 11,
+    "BSP\tNODES": 14
+  },
+  "native_reloaded": {
+    "MAP\tBRUSHES": 2,
+    "MAP\tZONES": 1,
+    "BSP\tPOLYS": 11,
+    "BSP\tNODES": 14
+  },
+  "exact_authored_delta": true,
+  "source_files_verified": 119
+}

@@ -1,0 +1,39 @@
+{
+  "map_sha256": "d7a7bd7d8c396d1ea6a7dd931c56ff99a36ee3f26020719a3b39b9944bd9d22b",
+  "material_package_sha256": "cd1e3f76e4531f75a1989ab3b5f5f1db3ec90368c57180936e05d2735a270818",
+  "native_client_sha256": "03e2900bdc7848ad6b86d3171f19e25a8e395faafbd9ee4fd9f5c30f6a2d4dbe",
+  "pawn": [
+    "class=s_SWAT.s_Player_T radius=18.000000 half_height=39.000000"
+  ],
+  "routes": [
+    "FlatQA: FLAT_ROUTE entry_to_living pass=True",
+    "FlatQA: FLAT_ROUTE living_around_chair pass=True",
+    "FlatQA: FLAT_ROUTE living_to_shared_hall pass=True",
+    "FlatQA: FLAT_ROUTE hall_to_bedroom_turn pass=True",
+    "FlatQA: FLAT_ROUTE bedroom_threshold pass=True",
+    "FlatQA: FLAT_ROUTE side_of_bed pass=True",
+    "FlatQA: FLAT_ROUTE bathroom_approach pass=True",
+    "FlatQA: FLAT_ROUTE bathroom_threshold pass=True",
+    "FlatQA: FLAT_ROUTE bathroom_to_vanity pass=True",
+    "FlatQA: FLAT_ROUTE hall_to_counter pass=True",
+    "FlatQA: FLAT_TOTAL passed=10 failed=0"
+  ],
+  "cameras": [
+    "index=0 placed=True position=-167.000000,112.000000,69.000000",
+    "index=1 placed=True position=-68.000000,-46.000000,68.000000",
+    "index=2 placed=True position=-8.000000,55.000000,68.000000",
+    "index=3 placed=True position=99.000000,-72.000000,67.000000",
+    "index=4 placed=True position=92.000000,82.000000,66.000000"
+  ],
+  "screenshots": {
+    "entry": "292fddc04a669df37e9e563e9f2c0dff49654fb64359c099459b2e69f18ca606",
+    "living": "6ec73a4d1ccd0293ea1be32f16d198bd8669b4ba776dfc613c4c54858b6ab5fd",
+    "kitchen": "82695719826d58ed5912b874a67517f4016c72b9191d9941948557f45b9960fa",
+    "bedroom": "ea241afbdb5d2e847a755de591ab19fc266c3bfcdf2e9d85802745697a0cc610",
+    "bathroom": "8dbdeb56ee318ac45f3e2471013d1099d2ea02097a147b2c5d48dd0febdd6808"
+  },
+  "clean_exit": true,
+  "native_game_class": true,
+  "complete": true,
+  "route_pass": true
+}

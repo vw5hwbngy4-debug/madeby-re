@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "map_sha256": "d572113cf5adafa60bfc641265c01f094ebb737305b14bb260e0dde875ae4a91",
+  "probes": {
+    "physics": {
+      "events": [
+        "MarketQA: SNOW INTERCEPT PASS 30 2.137500",
+        "SnowDuel: COVER BROKEN SnowballTree",
+        "MarketQA: SNOW OPEN LINE PASS 1",
+        "SnowDuel: AWNING BOUNCE 318.000000,-428.000000,130.280365 0.000000,0.000000,1030.000000",
+        "MarketQA: AWNING RISE PASS 318.000000,-428.000000,176.605469 0.000000,0.000000,723.820801"
+      ]
+    },
+    "tactics": {
+      "events": [
+        "SnowDuel: RUBY COVER SnowballBakery SnowBakeryShelter0",
+        "MarketQA: TACTICS ENTER COVER SnowballBakery -448.768494,-310.904968,49.700001 XW-Northwatch.SnowBakeryShelter0",
+        "SnowDuel: RUBY SHELTER ARRIVAL SnowBakeryShelter0 -465.392426,-265.954742,49.700001",
+        "MarketQA: TACTICS COVER ARRIVED -465.392426,-265.954742,49.700001 SnowballBakery",
+        "SnowDuel: COVER BROKEN SnowballBakery",
+        "SnowDuel: RUBY COVER LOST -465.392426,-265.954742,49.700001",
+        "SnowDuel: RUBY FLANK -465.392426,-265.954742,49.700001 SnowFlankWestSideStreet",
+        "MarketQA: TACTICS DETOUR SELECTED XW-Northwatch.SnowFlankWestSideStreet",
+        "SnowDuel: RUBY ROUTE ARRIVAL SnowFlankWestSideStreet -595.113647,-228.960464,44.900002",
+        "MarketQA: TACTICS DETOUR FINISHED -597.225708,-228.367859,44.900002 AttackTarget"
+      ]
+    },
+    "recovery": {
+      "events": [
+        "MarketQA: RECOVERY STREET WALL -438.000000,152.000000,48.000000",
+        "SnowDuel: RUBY RECOVERY -440.896454,152.000000,52.800003 SnowEscape0",
+        "SnowDuel: RUBY ROUTE ARRIVAL SnowEscape0 -397.080536,-356.120331,44.900002",
+        "MarketQA: RECOVERY STREET CLEARED -396.345947,-358.044434,44.900002"
+      ]
+    },
+    "awning": {
+      "events": [
+        "MarketQA: APPLE STREET TAKEOFF 346.000000,-177.728058,40.900002 0.000000,-290.655518,0.000000",
+        "SnowDuel: AWNING BOUNCE 346.000000,-403.641693,131.988190 0.000000,-116.973999,1030.000000",
+        "MarketQA: APPLE STREET BOUNCE 346.000000,-403.641693,131.988190 0.000000,-116.973999,1030.000000",
+        "MarketQA: APPLE STREET APEX 268.154388 227.254395"
+      ]
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "sourceMapSha256": "4f8a27f17224ac90c84302e309cc6e22ab5fba0601d627e91aef3daebacebbe5",
+  "editedMapSha256": "d1a8025fa45e21a2f0e9de7a7f4069e7c889286aad524de748c2596b4b1768f0",
+  "editorSha256": "8dc985270180279349e5a65c2235f4f65b67feee9a894e2c46b56d015ee0f565",
+  "before": {
+    "MAP\tBRUSHES": 2,
+    "MAP\tZONES": 1,
+    "BSP\tPOLYS": 11,
+    "BSP\tNODES": 14
+  },
+  "after": {
+    "MAP\tBRUSHES": 3,
+    "MAP\tZONES": 1,
+    "BSP\tPOLYS": 16,
+    "BSP\tNODES": 24
+  },
+  "reloaded": {
+    "MAP\tBRUSHES": 3,
+    "MAP\tZONES": 1,
+    "BSP\tPOLYS": 16,
+    "BSP\tNODES": 24
+  },
+  "addedActor": "Brush1",
+  "addedBrushVertices": [
+    [
+      -480.0,
+      192.0,
+      0.0
+    ],
+    [
+      -480.0,
+      192.0,
+      64.0
+    ],
+    [
+      -480.0,
+      288.0,
+      0.0
+    ],
+    [
+      -480.0,
+      288.0,
+      64.0
+    ],
+    [
+      -352.0,
+      192.0,
+      0.0
+    ],
+    [
+      -352.0,
+      192.0,
+      64.0
+    ],
+    [
+      -352.0,
+      288.0,
+      0.0
+    ],
+    [
+      -352.0,
+      288.0,
+      64.0
+    ]
+  ],
+  "retainedActorNames": [
+    "Brush0",
+    "EnemyLight",
+    "FarRoute",
+    "JumpLedge",
+    "LedgeLight",
+    "LevelInfo0",
+    "NearRoute",
+    "ProbeStart",
+    "ProbeTurtle",
+    "RelayRoom",
+    "StartLight"
+  ],
+  "sourceFilesVerified": 119
+}

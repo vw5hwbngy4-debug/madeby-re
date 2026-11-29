@@ -1,0 +1,10 @@
+# ROUNDTRIP_REPORT.md
+`PASS_WITH_GUI_BUILD_BACKEND`
+The Tactical Ops 3.4 / Unreal 469e GUI editor successfully imported the canary T3D, rebuilt geometry/BSP, lighting and paths, and saved a new native `.unr`. The exact saved binary was then loaded by UCC, exported back to T3D, inspected with `packagedump`, and loaded by the real Tactical Ops server runtime.
+- Size: 187,025 bytes
+- SHA-256: `6753C5D6F3B926161C5DE39F56880BA55EDB55C274230245BDDCADF782F6C191`
+- Native BatchExport: PASS, 0 errors, 0 warnings
+- PackageDump: PASS, 0 errors, 0 warnings
+- Tactical Ops server smoke: PASS for 8 seconds
+Both native `ExecCommandlet` implementations completed import, BSP, lighting and path building but crashed during `MAP SAVE`. The editor commandlet owns a transient `WindowsViewport` through `MyLevel.Camera0.Player[0]`; package serialization follows that invalid reference and faults in `UObject::SavePackage`.
+- Batch-exported official T3D contains package-internal references to the original map package that cannot be blindly imported under a new package name.

@@ -1,0 +1,49 @@
+{
+  "map_sha256": "6e05173b6f4771e1146557e6dedf76b2f7300e6afacfd72d5287f324da94d433",
+  "material_package_sha256": "7746db3efb496a36b3f5b58e45278adb4fbe883053027d916fd2d7b795d1d98f",
+  "native_client_sha256": "03e2900bdc7848ad6b86d3171f19e25a8e395faafbd9ee4fd9f5c30f6a2d4dbe",
+  "pawn": [
+    "class=s_SWAT.s_Player_T radius=18.000000 half_height=39.000000"
+  ],
+  "routes": [
+    "FlatQA: FLAT_ROUTE entry_to_living pass=True",
+    "FlatQA: FLAT_ROUTE CLEARANCE_FAIL living_to_shared_hall sample=3 hit=-116.768456,14.400992,80.799995",
+    "FlatQA: FLAT_ROUTE CLEARANCE_FAIL living_to_shared_hall sample=6 hit=-90.074997,3.433916,96.500000",
+    "FlatQA: FLAT_ROUTE CLEARANCE_FAIL living_to_shared_hall sample=7 hit=-80.500000,-0.500000,96.500000",
+    "FlatQA: FLAT_ROUTE living_to_shared_hall pass=False",
+    "FlatQA: FLAT_ROUTE hall_to_bedroom_turn pass=True",
+    "FlatQA: FLAT_ROUTE CLEARANCE_FAIL bedroom_threshold sample=2 hit=40.416664,-82.000000,56.071426",
+    "FlatQA: FLAT_ROUTE CLEARANCE_FAIL bedroom_threshold sample=3 hit=41.666668,-82.000000,56.500000",
+    "FlatQA: FLAT_ROUTE CLEARANCE_FAIL bedroom_threshold sample=4 hit=47.500000,-82.000000,56.500000",
+    "FlatQA: FLAT_ROUTE CLEARANCE_FAIL bedroom_threshold sample=5 hit=53.333336,-82.000000,56.500000",
+    "FlatQA: FLAT_ROUTE bedroom_threshold pass=False",
+    "FlatQA: FLAT_ROUTE side_of_bed pass=True",
+    "FlatQA: FLAT_ROUTE bathroom_approach pass=True",
+    "FlatQA: FLAT_ROUTE CLEARANCE_FAIL bathroom_threshold sample=3 hit=40.366669,95.000000,56.134209",
+    "FlatQA: FLAT_ROUTE CLEARANCE_FAIL bathroom_threshold sample=4 hit=45.000000,95.000000,56.500000",
+    "FlatQA: FLAT_ROUTE CLEARANCE_FAIL bathroom_threshold sample=5 hit=51.333336,95.000000,56.500000",
+    "FlatQA: FLAT_ROUTE CLEARANCE_FAIL bathroom_threshold sample=6 hit=57.666664,95.000000,56.500000",
+    "FlatQA: FLAT_ROUTE bathroom_threshold pass=False",
+    "FlatQA: FLAT_ROUTE bathroom_to_vanity pass=True",
+    "FlatQA: FLAT_ROUTE hall_to_counter pass=True",
+    "FlatQA: FLAT_TOTAL passed=6 failed=3"
+  ],
+  "cameras": [
+    "index=0 placed=True position=-167.000000,112.000000,45.000000",
+    "index=1 placed=True position=-58.000000,-49.000000,48.000000",
+    "index=2 placed=True position=-4.000000,71.000000,46.000000",
+    "index=3 placed=True position=99.000000,-72.000000,45.000000",
+    "index=4 placed=True position=92.000000,82.000000,45.000000"
+  ],
+  "screenshots": {
+    "entry": "20095a7d40778843a08657f5c7dd5bead951f16e470dc568ccced45a383c5e4c",
+    "living": "dab90bd97dee7f1a8670c4098b864c0078235c16ee16007fd7d692eca8b21718",
+    "kitchen": "37325c27388f112a328dc83bb5fad961e99d0306a774a8686b7870116ed76f41",
+    "bedroom": "c7fdc341698638a5ae5b63b06f383ffa05dee3bdcd96043e79e906b9914feb3c",
+    "bathroom": "ed7a3e6e7c49ce968c598dd00b223d70131160b212212e705babbda6d4bb68fb"
+  },
+  "clean_exit": true,
+  "native_game_class": true,
+  "complete": true,
+  "route_pass": false
+}

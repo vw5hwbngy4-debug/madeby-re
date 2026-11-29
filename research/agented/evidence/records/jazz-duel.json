@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "map_sha256": "2c821116f589b7ba8718ce7830ece87cb8612f7accd619d05d50c1c59005ed6d",
+  "fixture": "Two authored battle starts for initial combat; normal spawn selection thereafter.",
+  "events": [
+    "BATTLE CONFIG MarketQA.SquareDuelGameProbe XW-Northwatch.SquareBotInfo0 1 10",
+    "BOT SPAWN ExpeditionFlow.SquareBattleBot 358.000000,-241.000000,50.000000 XW-Northwatch.JackrabbitGun1 -306.000000,-526.000000,40.799999",
+    "BOT MOTION RandomWander 426.502899,-299.839874,44.900002",
+    "BOT SEES PLAYER AttackTarget",
+    "BOT HIT 100 90",
+    "PLAYER HIT 100 92",
+    "PLAYER SCORE 1.000000",
+    "BOT RESPAWN 107.000000,1295.000000,49.000000 100",
+    "BATTLE FINISH 1 True True True True True True"
+  ]
+}

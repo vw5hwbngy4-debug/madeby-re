@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "method": "Inside-Out Environmental Design",
+  "reference": "The Keeper's Flat",
+  "review": "2026-11-28 human positive assessment of human-scale living environment and meaningful details",
+  "runtime": "Tactical Ops 3.4 Fixed Pack / UT469e x86",
+  "expected": {
+    "actors": 237,
+    "brush_faces": 1382,
+    "player_radius_uu": 18,
+    "player_half_height_uu": 39,
+    "clearance_routes": 10,
+    "camera_views": 5,
+    "bot_routes_applicable": false
+  },
+  "artifacts": {
+    "TO-KeepersFlat.unr": "d7a7bd7d8c396d1ea6a7dd931c56ff99a36ee3f26020719a3b39b9944bd9d22b",
+    "KeepersFlat.utx": "cd1e3f76e4531f75a1989ab3b5f5f1db3ec90368c57180936e05d2735a270818",
+    "authored.snapshot.json": "4ab7e9a8f8be7614680ca45fac8fbbca315173533b94c46fd45379df493063b2",
+    "saved.snapshot.json": "2dd02adde65d40547a8873d7ccaa1b832cfefadd30a50a77714b4310d5f5f681",
+    "independent-ucc.log": "9db1b219e7c4a8c0ca51ef2b25159fc2e4383380ae7d52d658d28055bb4a89ff",
+    "client/validation.json": "de2adf8004b439e6a9e11ec6e931431aa383fa221488a22fbcbe51866db0c0fe"
+  }
+}
