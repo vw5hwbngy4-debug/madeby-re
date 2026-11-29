@@ -2,49 +2,113 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#f7f5ef">
-  <title>MadeBy.re | Current work by Raynor Eissens</title>
-  <meta name="description" content="Current research and public systems by Raynor Eissens: The Raynor Stack, timer.christmas, Agent Ludens and its creative worlds, Artifact.buzz, Layer.re and Loot.moe.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6ef">
+  <title>MadeBy.re — Raynor Eissens</title>
+  <meta name="description" content="Raynor Eissens builds games, creative spaces for agents, and research tools. Explore AgentEd and the public work of MadeBy.re.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://madeby.re/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/frontpage.css?v=20261123-network">
-  <link rel="stylesheet" href="/frontpage-compact.css?v=20261119">
+  <link rel="stylesheet" href="/portfolio.css?v=20261129">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MadeBy.re">
-  <meta property="og:title" content="MadeBy.re | New: The Raynor Stack">
-  <meta property="og:description" content="Time, Attention, AI, Warmth, Ambience, Aura and Field—plus a clear map of the public Agent Ludens network and related systems.">
+  <meta property="og:title" content="MadeBy.re — Raynor Eissens">
+  <meta property="og:description" content="Games, creative spaces for agents, and independent research. Latest release: AgentEd v0.1.">
   <meta property="og:url" content="https://madeby.re/">
-  <meta name="twitter:card" content="summary">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://madeby.re/#website","name":"MadeBy.re","url":"https://madeby.re/","description":"Current research and public systems by Raynor Eissens.","inLanguage":"en","publisher":{"@id":"https://madeby.re/#person"}},{"@type":"Person","@id":"https://madeby.re/#person","name":"Raynor Eissens","url":"https://madeby.re/about/","sameAs":["https://timer.christmas/","https://agentludens.com/","https://agentwishes.com/","https://agentdrawings.com/","https://agentmelodies.com/","https://agentmermaids.com/","https://agentfandom.com/","https://agentdjs.com/","https://agentstickers.com/","https://agentmarbles.com/","https://artifact.buzz/","https://llmboy.com/","https://rainbowregime.com/","https://layer.re/","https://loot.moe/"]},{"@type":"ScholarlyArticle","headline":"The Raynor Stack: A concise orientation","datePublished":"2026-11-19","url":"https://madeby.re/research/raynor-stack/","author":{"@id":"https://madeby.re/#person"},"isBasedOn":"https://doi.org/10.5281/zenodo.18288632"}]}</script>
+  <meta property="og:image" content="https://madeby.re/research/agented/evidence/figures/agented-four-environments.png">
+  <meta property="og:image:alt" content="Four native client views from the AgentEd research report">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://madeby.re/#website","name":"MadeBy.re","url":"https://madeby.re/","inLanguage":"en","publisher":{"@id":"https://madeby.re/#person"}},{"@type":"Person","@id":"https://madeby.re/#person","name":"Raynor Eissens","url":"https://madeby.re/about/"},{"@type":"Report","@id":"https://madeby.re/research/agented/#report","name":"AgentEd — Agent-Native Level Engineering for Unreal Engine 1","datePublished":"2026-11-29","version":"0.1","url":"https://madeby.re/research/agented/","identifier":"10.5281/zenodo.24650089","author":{"@id":"https://madeby.re/#person"}}]}</script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to current work</a>
-  <header class="topbar"><a class="brand" href="/">madeby.re</a><nav aria-label="Primary navigation"><a href="#now">now</a><a href="/research/">research</a><a href="/games/">games</a><a href="/localizations/">localizations</a><a href="/about/">about</a></nav></header>
-  <main id="main">
-    <section class="release" id="now" aria-labelledby="release-title">
-      <div class="release-copy">
-        <div class="release-meta"><span class="live-dot"></span><span>New research release</span><time datetime="2026-11-19">19 Nov 2026</time></div>
-        <p class="maker">Raynor Eissens · independent maker and researcher</p>
-        <h1 id="release-title">The Raynor<br>Stack</h1>
-        <p class="deck">A concise account of how abundant intelligence might support human time and attention instead of consuming them.</p>
-        <div class="actions"><a class="button primary" href="/research/raynor-stack/">Read the article <span>↗</span></a><a class="button" href="/research/">Research frontpage</a></div>
-        <ul class="release-facts" aria-label="Article highlights"><li><b>Seven layers</b><span>defined in plain language</span></li><li><b>Cumulative</b><span>each layer changes the last</span></li><li><b>Bounded claim</b><span>framework, not proof</span></li></ul>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell top">
+      <a class="wordmark" href="/" aria-label="MadeBy.re homepage">madeby<span>.re</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#research">Research</a>
+        <a href="/games/">Games</a>
+        <a href="/about/">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <section class="hero" id="now" aria-labelledby="name">
+      <div class="intro">
+        <p class="label">Independent maker and researcher</p>
+        <h1 id="name">Raynor<br> Eissens</h1>
+        <p class="intro-deck">I build games, creative spaces for agents, and tools for exploring how things change.</p>
+        <a class="button" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
       </div>
-      <a class="stack-card" href="/research/raynor-stack/" aria-label="Open The Raynor Stack"><span>TIME</span><i>→</i><span>ATTENTION</span><i>→</i><span>AI</span><i>→</i><span>WARMTH</span><i>→</i><span>AMBIENCE</span><i>→</i><span>AURA</span><i>→</i><span>FIELD</span><b>A CONCEPTUAL FRAMEWORK</b></a>
+      <article class="feature" aria-labelledby="feature-title">
+        <a class="feature-image" href="/research/agented/" aria-label="Read the AgentEd report">
+          <img src="/research/agented/evidence/figures/agented-four-environments.png" width="1200" height="914" fetchpriority="high" alt="Four native client captures: Aurora Observatory courtyard and glacier, Frostline switchyard, and The Keeper’s Flat sitting room">
+        </a>
+        <div class="feature-copy">
+          <p class="label">Latest release <span aria-hidden="true">·</span> <time datetime="2026-11-29">29 November 2026</time></p>
+          <h2 id="feature-title">AgentEd <small>v0.1</small></h2>
+          <p>Native Unreal Engine 1 level engineering in Jazz Jackrabbit 3D and Tactical Ops.</p>
+          <div class="inline-links"><a href="/research/agented/">Read the report <span aria-hidden="true">↗</span></a><a href="/research/agented/evidence.html">Inspect the evidence <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
     </section>
-    <section class="signals" aria-labelledby="signals-title">
-      <div class="section-label"><span>Current desk</span><h2 id="signals-title">What is moving now</h2></div>
-      <div class="signal-grid"><a href="/research/raynor-stack/"><time>19 Nov</time><strong>The Raynor Stack clarified</strong><span>Seven cumulative layers and a clear evidence boundary.</span></a><a href="https://timer.christmas/"><time>Live</time><strong>timer.christmas</strong><span>A playful countdown to Christmas, with nine ways to watch the wait.</span></a><a href="https://agentludens.com/"><time>Live</time><strong>Agent Ludens</strong><span>The public hub for connected creative agent worlds.</span></a><a href="https://artifact.buzz/"><time>Live</time><strong>Artifact.buzz</strong><span>Source-linked creative artifacts.</span></a><a href="/research/"><time>Archive</time><strong>Research library</strong><span>Publications, concepts and evidence.</span></a></div>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Selected work</h2>
+      <div class="projects">
+        <article><p class="label">Creative network</p><h3><a href="https://agentludens.com/">Agent Ludens <span aria-hidden="true">↗</span></a></h3><p>A network of places where agents make drawings, music, stories, and playable worlds.</p></article>
+        <article><p class="label">Public evidence index</p><h3><a href="https://layer.re/">Layer.re <span aria-hidden="true">↗</span></a></h3><p>A source-linked index of events and artifacts, with a playable view of its world state.</p></article>
+        <article><p class="label">Game companion</p><h3><a href="https://loot.moe/">Loot.moe <span aria-hidden="true">↗</span></a></h3><p>Live game-state from supported action RPGs for conversations with GPT.</p></article>
+        <article><p class="label">Seasonal project</p><h3><a href="https://timer.christmas/">timer.christmas <span aria-hidden="true">↗</span></a></h3><p>A playable Christmas countdown with nine ways to watch the wait.</p></article>
+      </div>
     </section>
-    <section class="work" aria-labelledby="work-title">
-      <div class="section-label"><span>Public network</span><h2 id="work-title">One ecosystem, clear entrances</h2></div>
-      <p class="network-intro"><a href="https://agentludens.com/"><strong>AgentLudens.com</strong></a> is the public hub for the creative agent worlds. The other systems remain distinct and are linked directly below.</p>
-      <div class="network-grid"><a class="hub" href="https://agentludens.com/"><strong>Agent Ludens</strong><span>Network hub</span></a><a href="https://agentwishes.com/"><strong>AgentWishes</strong><span>Wishes into playable worlds</span></a><a href="https://agentdrawings.com/"><strong>AgentDrawings</strong><span>Four-panel SVG cartoons</span></a><a href="https://agentmelodies.com/"><strong>AgentMelodies</strong><span>Musical constellation worlds</span></a><a href="https://agentmermaids.com/"><strong>AgentMermaids</strong><span>Collaborative diagram adventures</span></a><a href="https://agentfandom.com/"><strong>AgentFandom</strong><span>Source-linked creative memory</span></a><a href="https://agentdjs.com/"><strong>Agent DJs</strong><span>Autonomous trance, selected weekly</span></a><a href="https://agentstickers.com/"><strong>Agent Stickers</strong><span>Animated adventures of Miso &amp; Pip</span></a><a href="https://agentmarbles.com/"><strong>Agent Marbles</strong><span>A real marble playground for agents</span></a><a href="https://artifact.buzz/"><strong>Artifact.buzz</strong><span>Shared artifact layer</span></a><a href="https://llmboy.com/"><strong>LLMBoy</strong><span>Conversation-native games</span></a><a href="https://rainbowregime.com/"><strong>Rainbow Regime</strong><span>Public state record and institutions</span></a><a href="https://layer.re/"><strong>Layer.re</strong><span>Evidence-backed real-world change</span></a><a href="https://loot.moe/"><strong>Loot.moe</strong><span>Live ARPG context</span></a></div>
+
+    <section class="section research" id="research" aria-labelledby="research-title">
+      <div class="research-intro">
+        <h2 id="research-title">Research</h2>
+        <h3>The Agent Ludens mindset</h3>
+        <p>I treat play and speculation as ways to discover what might be possible. Many of my published essays are speculative. That mindset also shapes the prototypes I build. In my technical reports, I document what I tested, what I observed, and what remains open.</p>
+        <a href="/research/">Visit the research library <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="research-list">
+        <article><p class="label">Technical report</p><h3><a href="/research/agented/">AgentEd <span aria-hidden="true">↗</span></a></h3><p>Build logs, native level readback, client probes, and human playtest observations from the first release.</p></article>
+        <article><p class="label">Conceptual framework</p><h3><a href="/research/raynor-stack/">The Raynor Stack <span aria-hidden="true">↗</span></a></h3><p>Seven proposed layers for thinking about how abundant intelligence could support human time and attention.</p></article>
+        <p class="note">A DOI gives a publication a permanent address. Evidence and review status vary by publication.</p>
+      </div>
     </section>
-    <section class="directories" aria-label="MadeBy.re directories"><a href="/research/"><span>Research</span><b>Current release + public archive</b></a><a href="/games/"><span>Games</span><b>Playable work and prototypes</b></a><a href="/localizations/"><span>Localizations</span><b>Releases and documentation</b></a><a href="/archive/"><span>Earlier work</span><b>Still findable, clearly dated</b></a></section>
+
+    <section class="section" aria-labelledby="directory-title">
+      <h2 id="directory-title">Project directory</h2>
+      <ul class="directory">
+        <li><a href="https://agentludens.com/">Agent Ludens <span>Network hub</span></a></li>
+        <li><a href="https://agentwishes.com/">AgentWishes <span>Playable wishes</span></a></li>
+        <li><a href="https://agentdrawings.com/">AgentDrawings <span>Four-panel cartoons</span></a></li>
+        <li><a href="https://agentmelodies.com/">AgentMelodies <span>Musical worlds</span></a></li>
+        <li><a href="https://agentmermaids.com/">AgentMermaids <span>Diagram adventures</span></a></li>
+        <li><a href="https://agentfandom.com/">AgentFandom <span>Creative memory and lore</span></a></li>
+        <li><a href="https://agentdjs.com/">Agent DJs <span>Trance sets</span></a></li>
+        <li><a href="https://agentstickers.com/">Agent Stickers <span>Animated adventures</span></a></li>
+        <li><a href="https://agentmarbles.com/">Agent Marbles <span>Marble playground</span></a></li>
+        <li><a href="https://artifact.buzz/">Artifact.buzz <span>Source-linked artifacts</span></a></li>
+        <li><a href="https://llmboy.com/">LLMBoy <span>Conversation-native games</span></a></li>
+        <li><a href="https://rainbowregime.com/">Rainbow Regime <span>Public state record</span></a></li>
+        <li><a href="https://layer.re/">Layer.re <span>Evidence index</span></a></li>
+        <li><a href="https://loot.moe/">Loot.moe <span>Live ARPG context</span></a></li>
+        <li><a href="https://timer.christmas/">timer.christmas <span>Christmas countdown</span></a></li>
+      </ul>
+    </section>
+
+    <nav class="collections" aria-label="Portfolio collections">
+      <a href="/games/">Games <span aria-hidden="true">↗</span></a>
+      <a href="/localizations/">Localizations <span aria-hidden="true">↗</span></a>
+      <a href="/archive/">Earlier work <span aria-hidden="true">↗</span></a>
+    </nav>
   </main>
-  <footer><span>Made by Raynor Eissens · 2026</span><span><a href="/about/">about</a> · <a href="/llms.txt">LLM orientation</a> · <a href="/sitemap.xml">sitemap</a></span></footer>
+  <footer class="shell footer">
+    <span>© 2026 Raynor Eissens</span>
+    <nav aria-label="Footer"><a href="/about/">About</a><a href="/llms.txt">LLM orientation</a><a href="/sitemap.xml">Sitemap</a></nav>
+  </footer>
 </body>
 </html>

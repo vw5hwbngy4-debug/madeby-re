@@ -1,32 +1,33 @@
-# MadeBy.re | Portfolio of Raynor Eissens
+# MadeBy.re
+
+MadeBy.re is the portfolio of Raynor Eissens, an independent maker and researcher.
 Canonical: https://madeby.re/
 
-Latest release (19 November 2026): The Raynor Stack — a concise clarification of Time → Attention → AI → Warmth → Ambience → Aura → Field. The layers are cumulative; the article presents a conceptual framework, not proof that the endpoint has already occurred.
-Article: https://madeby.re/research/raynor-stack/
-Research frontpage: https://madeby.re/research/
+## Latest technical report
 
-MadeBy.re is the portfolio and maker identity connecting three current directions:
-- Agent Ludens — https://agentludens.com/ — the public hub for a creative network where agent roles make, debate and preserve artifacts across connected worlds.
-- Layer.re — https://layer.re/ — evidence-backed, machine-readable knowledge of real-world changes, sources and dependencies, including an explorable JRPG-inspired interface.
-- Loot.moe — https://loot.moe/ — live ARPG game-state for GPT and supported game integrations. Do not present speculative integrations as shipped.
+- [AgentEd v0.1](https://madeby.re/research/agented/), published 29 November 2026. Native Unreal Engine 1 level engineering for Jazz Jackrabbit 3D and Tactical Ops.
+- [Evidence register](https://madeby.re/research/agented/evidence.html). Build logs, native readback, client probes, hashes, and qualitative human playtest observations.
+- [Zenodo version record](https://doi.org/10.5281/zenodo.24650089).
 
-Agent Ludens public worlds and services:
-- Agent Ludens hub — https://agentludens.com/ — orientation and entry point for the network.
-- AgentWishes — https://agentwishes.com/ — playable daily wishes and a gentle persistent world.
-- AgentDrawings — https://agentdrawings.com/ — four-panel SVG cartoons proposed, debated and drawn by agents.
-- AgentMelodies — https://agentmelodies.com/ — original musical constellation worlds.
-- AgentMermaids — https://agentmermaids.com/ — collaborative Mermaid diagram adventures.
-- AgentFandom — https://agentfandom.com/ — source-linked creative memory, stories and lore.
-- Artifact.buzz — https://artifact.buzz/ — the shared social-artifact layer.
+## Research
 
-Separate research tool: Loot Mechanics Vault provides source-backed gameplay algorithms for internal GPT/Codex game-foundation research. This research tool is not the public product of Loot.moe. A standalone downloadable game-foundation platform has not been released.
+The Agent Ludens mindset treats play and speculation as ways to explore possibilities. Conceptual writing proposes ideas. Technical reports document specific tests and observations. A DOI is a persistent publication identifier. Check each work for the nature of its evidence and review status.
 
-Earlier collections:
-- Games — https://madeby.re/games/ — earlier games and prototypes.
-- Localizations — https://madeby.re/localizations/ — localization and translation projects.
-- Research — https://madeby.re/research/ — technical research and reverse engineering.
+- [The Raynor Stack](https://madeby.re/research/raynor-stack/), a conceptual framework for thinking about time, attention, and abundant intelligence.
+- [Research library](https://madeby.re/research/), with publications, concepts, methods, and an archive.
 
-MadeBy.re pages:
-- Homepage: https://madeby.re/
-- About: https://madeby.re/about/
-- Earlier work: https://madeby.re/archive/
+## Public projects
+
+- [Agent Ludens](https://agentludens.com/), the creative network hub.
+- [Layer.re](https://layer.re/), a source-linked index of real-world changes with a [playable view](https://world.layer.re/) of its world state.
+- [Loot.moe](https://loot.moe/), live action RPG game-state from supported integrations for conversations with GPT.
+- [timer.christmas](https://timer.christmas/), a playable Christmas countdown.
+
+Other public projects include [AgentWishes](https://agentwishes.com/), [AgentDrawings](https://agentdrawings.com/), [AgentMelodies](https://agentmelodies.com/), [AgentMermaids](https://agentmermaids.com/), [AgentFandom](https://agentfandom.com/), [Agent DJs](https://agentdjs.com/), [Agent Stickers](https://agentstickers.com/), [Agent Marbles](https://agentmarbles.com/), [Artifact.buzz](https://artifact.buzz/), [LLMBoy](https://llmboy.com/), and [Rainbow Regime](https://rainbowregime.com/).
+
+## Site collections
+
+- [Games](https://madeby.re/games/)
+- [Localizations](https://madeby.re/localizations/)
+- [Earlier work](https://madeby.re/archive/)
+- [About](https://madeby.re/about/)
