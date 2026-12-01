@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Related Work &amp; Research Priority · AgentEd | Raynor Eissens Research</title>
+  <meta name="description" content="A preliminary prior-art review for AgentEd, covering Unreal Agent Harness, native UE1 editor interfaces, procedural maps and browser experiences.">
+  <link rel="canonical" href="https://madeby.re/research/agented/related-work.html">
+  <link rel="stylesheet" href="v0.2/article.css?v=timeline-mobile-1">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="shell top-inner">
+      <a class="wordmark" href="../">Raynor Eissens <span>Independent research</span></a>
+      <nav aria-label="Research navigation"><a href="./">AgentEd lineage and editions</a></nav>
+    </div>
+  </header>
+  <main id="main" class="shell release-article">
+    <article>
+      <h1>Related Work &amp; Research Priority</h1>
+      <p><strong>Raynor Eissens</strong><br>
+      Preliminary prior-art review · <time datetime="2026-12-01">1 December 2026</time></p>
+      <p class="actions"><a class="primary" href="v0.2/">Read AgentEd v0.2</a><a href="v0.2/evidence.html">Evidence register</a><a href="https://doi.org/10.5281/zenodo.24721329">v0.2 DOI</a></p>
+
+      <h2>Unreal Agent Harness</h2>
+      <p>Kirk LaSalle’s Unreal Agent Harness (UAH) is earlier related work in LLM-assisted UnrealEd automation. GitHub dates the repository’s creation and initial commit to 23 August 2026. A 25 August commit records the Mind-to-World Synthesizer. The 29 October snapshot documents Unreal Tournament ’99 and Tactical Ops support, along with procedural CSG, lighting and navigation workflows. <a href="https://github.com/kirklasalle/unrealagentharness/commit/11f0680609852d7a92c12db6826d4734ce1933ad">Initial commit</a> · <a href="https://github.com/kirklasalle/unrealagentharness/commit/41ebfeea8f5f33bcc1eb7ae10ba6a8740506a822">Synthesizer commit</a> · <a href="https://github.com/kirklasalle/unrealagentharness/blob/db4b806bb1992d54ccec83330d6e0a452e42a832/README.md">29 October README</a></p>
+      <p>UAH’s inspected Windows controller finds a running UnrealEd window and submits commands through its command-line control using Win32 messages. AgentEd’s documented Jazz400 workflow uses an x86 host to call the native editor bridge without loading the original editor frontend. A separate native process then reopens the saved UNR, and UCC exports geometry for readback. AgentEd records the native hosting breakthrough on 28 November 2026. <a href="https://github.com/kirklasalle/unrealagentharness/blob/db4b806bb1992d54ccec83330d6e0a452e42a832/core/engine_controller.py">UAH controller source</a> · <a href="AgentEd-v0.1.pdf">AgentEd v0.1 technical report</a> · <a href="evidence.html">AgentEd v0.1 evidence</a></p>
+
+      <h2>Other precedents</h2>
+      <ul>
+        <li><a href="https://www.unrealty.net/icculus-emscripten-ue1">Unrealty</a> documents an Emscripten port for running UE1 experiences in a browser in 2017.</li>
+        <li><a href="https://www.moddb.com/games/unreal-tournament/downloads/unrealed-dungeon-maker-v3">UnrealED Dungeon Maker</a> and <a href="https://github.com/thevot/Forge99">Forge99</a> provide earlier examples of procedural level generation for Unreal Tournament.</li>
+        <li>The <a href="https://planetdeusex.ru/forum/topic/9730-dxeditplus-расширенный-редактор-карт-но-есть-одно-но/?comment=97266&amp;do=findComment">DXEditPlus developer’s 2024 write-up</a> describes direct calls into Deus Ex’s <code>Editor.dll</code>, including initialization, shutdown, command execution and property access.</li>
+        <li>The September 2026 release descriptions for <a href="https://www.moddb.com/games/unreal-tournament/addons/aurora-bridge">Aurora Bridge</a> and <a href="https://www.moddb.com/games/unreal-tournament/addons/dm-neonrain">DM NeonRain</a> report ChatGPT assistance in producing Unreal Tournament maps.</li>
+      </ul>
+
+      <h2>SpawnMap.ai chronology</h2>
+      <p>The archived Suzhou Canal v3 runtime receipt records session <code>20260813-205443-15249</code> for a short bot-only Tactical Ops run after GPT-assisted edits. The date encoded in the session ID is 13 August 2026, ten days before the earliest UAH commit located in its public history. GitHub dates the creation of the SpawnMap archive repository to 23 September 2026. The date when the August experiment first became public remains independently unverified. <a href="https://github.com/vw5hwbngy4-debug/image-to-unreal-map/blob/b45ad4c56bbceca466e1b6aefc2a7c492a90d57e/data/semantic-runtime-v011/suzhou-v3.semantic-runtime-summary.json">Original runtime summary</a> · <a href="evidence/records/spawnmap-runtime.json">Archived runtime receipt</a> · <a href="evidence/records/spawnmap-provenance.json">Map provenance</a></p>
+
+      <h2>Research priority</h2>
+      <p>AgentEd’s documented contribution is the integration of direct native editor hosting, agent-directed level construction, separate saved-package readback, runtime validation, cross-runtime world production and interactive browser export. The v0.2 report documents separate native builds of the same original festival world for Unreal Tournament, Tactical Ops and the Jazz Jackrabbit 3D Jazz400 prototype, with runtime samples and a public browser demonstration. <a href="v0.2/#3-native-portability-and-generalization">v0.2 portability results</a> · <a href="v0.2/evidence.html">v0.2 reproducibility evidence</a> · <a href="https://agentmapfactory.com/worlds/festival/">Playable festival</a></p>
+      <p>The preliminary review found no earlier publicly documented equivalent that combined these capabilities across those three targets. It used public repositories, release listings, community forums and source inspection. Independent execution of the other systems, a comprehensive search and verification of the original SpawnMap publication chronology remain open. <strong>Worldwide precedence has not been established.</strong></p>
+    </article>
+  </main>
+  <footer class="shell"><a href="./">AgentEd research lineage</a></footer>
+</body>
+</html>
