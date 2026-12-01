@@ -5,9 +5,9 @@ Canonical: https://madeby.re/
 
 ## Latest technical report
 
-- [AgentEd v0.1](https://madeby.re/research/agented/), published 29 November 2026. Native Unreal Engine 1 level engineering for Jazz Jackrabbit 3D and Tactical Ops.
-- [Evidence register](https://madeby.re/research/agented/evidence.html). Build logs, native readback, client probes, hashes, and qualitative human playtest observations.
-- [Zenodo version record](https://doi.org/10.5281/zenodo.24650089).
+- [AgentEd v0.2](https://madeby.re/research/agented/v0.2/), published 1 December 2026. Native UE1 portability across Unreal Tournament, Tactical Ops and Jazz400, Universal Browser Export, and the public AgentMapFactory launch.
+- [Evidence register](https://madeby.re/research/agented/v0.2/evidence.html) and [version DOI](https://doi.org/10.5281/zenodo.24721329).
+- [Research lineage and original v0.1 edition](https://madeby.re/research/agented/).
 
 ## Research
 

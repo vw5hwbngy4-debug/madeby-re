@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite the versioned report when referring to these findings."
+title: "AgentEd — Agent-Native Level Engineering for Unreal Engine 1"
+type: dataset
+version: "0.2"
+date-released: 2026-12-01
+license: CC-BY-4.0
+authors:
+  - family-names: Eissens
+    given-names: Raynor
+url: "https://madeby.re/research/agented/v0.2/"
+keywords:
+  - "AgentEd"
+  - "AgentMapFactory"
+  - "Unreal Engine 1"
+  - "Unreal Tournament"
+  - "Tactical Ops"
+  - "Jazz400"
+  - "editor automation"
+  - "BSP"
+  - "Universal Browser Export"
+  - "reproducibility"
+preferred-citation:
+  type: report
+  title: "AgentEd — Agent-Native Level Engineering for Unreal Engine 1"
+  authors:
+    - family-names: Eissens
+      given-names: Raynor
+  year: 2026
+  version: "0.2"
+  url: "https://madeby.re/research/agented/v0.2/"
+  doi: "10.5281/zenodo.24721329"

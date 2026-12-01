@@ -1,0 +1,922 @@
+[
+  {
+    "group": "E01",
+    "label": "ut native ride",
+    "source_sha256": "626dff0ab4d335b7b8572bbeece4e0903ed6cac8cc8706f1e65f62b6e80e052b",
+    "result": {
+      "target": "ut",
+      "map_sha256": "509e5efd2012695bf820aebbde79d36e5ca2f3b60c893f92350adfacc28f1296",
+      "client_sha256": "03e2900bdc7848ad6b86d3171f19e25a8e395faafbd9ee4fd9f5c30f6a2d4dbe",
+      "events": [
+        "ScriptLog: RIDE QA AIR START PASS t=0.449892 rise=250.001495",
+        "ScriptLog: RIDE QA FIRST DOCK PASS t=63.069309 high=623.684509 peak=145.129181",
+        "ScriptLog: RIDE QA TAKEOFF 680.000000,-830.796814,248.800003 speed=250.683029",
+        "ScriptLog: RIDE QA BOARD PASS offset=0.000000,-15.784790,40.254120 takeoff=680.000000,-830.796814,248.800003",
+        "ScriptLog: RIDE QA DOCK WINDOW PASS seconds=7.547527",
+        "ScriptLog: RIDE QA CARRY PASS rise=90.420563 base=City-ThousandArtifacts.SkyDragonRide",
+        "ScriptLog: RIDE QA LINE City-ThousandArtifacts.RideTarget0 source=777.860657,-755.226624,427.866730",
+        "ScriptLog: RIDE QA HIT PASS damage=40",
+        "ScriptLog: RIDE QA WEAPON PASS weapon=City-ThousandArtifacts.ShockRifle0 target_hit=True",
+        "ScriptLog: RIDE QA EDGE PASS deltaAcross=72.585266 physics=2",
+        "ScriptLog: RIDE QA RETURN PASS dock=679.069946,-746.031738,252.301712"
+      ],
+      "client_exit": 0
+    }
+  },
+  {
+    "group": "E01",
+    "label": "ut capsule and systems audit",
+    "source_sha256": "1d82e4bd0f09c0f68a3766e36480347e1ae00759e14958748c442b8fa1abd3e5",
+    "result": {
+      "map_sha256": "509e5efd2012695bf820aebbde79d36e5ca2f3b60c893f92350adfacc28f1296",
+      "client_sha256": "03e2900bdc7848ad6b86d3171f19e25a8e395faafbd9ee4fd9f5c30f6a2d4dbe",
+      "checks_passed": 50,
+      "checks_failed": 1,
+      "failed_samples": [
+        "ScriptLog: CITY ROUTE arrival_tea_lane pass=False sample=52 point=522.761047,-680.433655,105.000000 obstacle=City-ThousandArtifacts.LevelInfo0"
+      ]
+    }
+  },
+  {
+    "group": "E01",
+    "label": "to native ride",
+    "source_sha256": "c5cf49a5a051618c5935120ea0be12a6ab36acf87cf04df8bafcaed84d4df7fe",
+    "result": {
+      "target": "to",
+      "map_sha256": "fcacb522c926159fc0b3b65735e48c1a06b86c7dfd9356fa6248af33ed8df5be",
+      "client_sha256": "03e2900bdc7848ad6b86d3171f19e25a8e395faafbd9ee4fd9f5c30f6a2d4dbe",
+      "events": [
+        "ScriptLog: RIDE QA AIR START PASS t=0.498510 rise=250.001495",
+        "ScriptLog: RIDE QA FIRST DOCK PASS t=63.174191 high=623.770508 peak=145.128235",
+        "ScriptLog: RIDE QA TAKEOFF 680.000000,-829.874146,248.800003 speed=218.736145",
+        "ScriptLog: RIDE QA BOARD PASS offset=0.000000,-15.790161,42.792511 takeoff=680.000000,-829.874146,248.800003",
+        "ScriptLog: RIDE QA DOCK WINDOW PASS seconds=7.558887",
+        "ScriptLog: RIDE QA CARRY PASS rise=90.752441 base=TO-City-ThousandArtifacts.SkyDragonRide",
+        "ScriptLog: RIDE QA LINE TO-City-ThousandArtifacts.RideTarget0 source=779.074280,-758.949280,428.198547",
+        "ScriptLog: RIDE QA WEAPON PASS weapon=TO-City-ThousandArtifacts.ShockRifle0 target_hit=False",
+        "ScriptLog: RIDE QA EDGE PASS deltaAcross=76.994934 physics=2",
+        "ScriptLog: RIDE QA RETURN PASS dock=680.000000,-746.000000,252.000000"
+      ],
+      "client_exit": 0
+    }
+  },
+  {
+    "group": "E01",
+    "label": "to capsule and systems audit",
+    "source_sha256": "055d44626f0bf98640a9d3f6a523b63e36eb519efd1fb7c4e7e640bdaa9ac9a8",
+    "result": {
+      "map_sha256": "fcacb522c926159fc0b3b65735e48c1a06b86c7dfd9356fa6248af33ed8df5be",
+      "client_sha256": "03e2900bdc7848ad6b86d3171f19e25a8e395faafbd9ee4fd9f5c30f6a2d4dbe",
+      "checks_passed": 50,
+      "checks_failed": 1,
+      "failed_samples": [
+        "ScriptLog: CITY ROUTE arrival_tea_lane pass=False sample=52 point=522.761047,-680.433655,105.000000 obstacle=TO-City-ThousandArtifacts.LevelInfo0"
+      ]
+    }
+  },
+  {
+    "group": "E01",
+    "label": "jazz native ride",
+    "source_sha256": "cf30936539ef2f0b0cca909dad46d6975b669edf7f0ef9212a6f71234ab862c5",
+    "result": {
+      "target": "jazz",
+      "map_sha256": "f6258c2eaec2fd6164e3a0e25a24547dd0fffbee552c6214c04ea5a8e8811cd5",
+      "client_sha256": "58946f5212c4e5987fec3776c3189fdd8120bc5cbbae5f8395a368ef35f252d5",
+      "events": [
+        "ScriptLog: RIDE QA AIR START PASS t=0.186911 rise=274.226990",
+        "ScriptLog: RIDE QA FIRST DOCK PASS t=63.527706 high=701.381958 peak=163.269485",
+        "ScriptLog: RIDE QA TAKEOFF 765.000000,-934.804688,271.424988 speed=65.759651",
+        "ScriptLog: RIDE QA BOARD PASS offset=0.000000,-65.382690,38.469452 takeoff=765.000000,-934.804688,271.424988",
+        "ScriptLog: RIDE QA DOCK WINDOW PASS seconds=7.625072",
+        "ScriptLog: RIDE QA CARRY PASS rise=90.518494 base=JJ3-City-ThousandArtifacts.SkyDragonRide",
+        "ScriptLog: RIDE QA LINE JJ3-City-ThousandArtifacts.SkyDragonRide source=904.008789,-908.269348,438.567322",
+        "ScriptLog: RIDE QA WEAPON PASS weapon=JJ3-City-ThousandArtifacts.JackrabbitGun0 target_hit=False",
+        "ScriptLog: RIDE QA EDGE PASS deltaAcross=154.948303 physics=2",
+        "ScriptLog: RIDE QA RETURN PASS dock=764.690430,-839.260559,283.600433"
+      ],
+      "client_exit": 0
+    }
+  },
+  {
+    "group": "E01",
+    "label": "jazz capsule and systems audit",
+    "source_sha256": "c8b20459c6b7d6c48f90aca297ae99e871f91ca0717c3a4e7e70dc9997d662a7",
+    "result": {
+      "map_sha256": "f6258c2eaec2fd6164e3a0e25a24547dd0fffbee552c6214c04ea5a8e8811cd5",
+      "client_sha256": "58946f5212c4e5987fec3776c3189fdd8120bc5cbbae5f8395a368ef35f252d5",
+      "checks_passed": 50,
+      "checks_failed": 1,
+      "failed_samples": [
+        "ScriptLog: CITY ROUTE arrival_tea_lane pass=False sample=59 point=589.078125,-765.553711,55.100002 obstacle=JJ3-City-ThousandArtifacts.LevelInfo0"
+      ]
+    }
+  },
+  {
+    "group": "E01",
+    "label": "Paired rebuild",
+    "source_sha256": "ad9f5ab752d374234fcc54a09c524027c830e9bc439005a19522efc4ed962e88",
+    "result": {
+      "native_inputs_equal": true,
+      "comparisons": {
+        "City-ThousandArtifacts": {
+          "authored_sha256": true,
+          "spatial": true,
+          "actors": true,
+          "face_bindings": true,
+          "brushes": true
+        },
+        "City-ThousandArtifacts-Base": {
+          "authored_sha256": true,
+          "spatial": true,
+          "actors": true,
+          "face_bindings": true,
+          "brushes": true
+        }
+      }
+    }
+  },
+  {
+    "group": "E02",
+    "label": "venice native build",
+    "source_sha256": "c4d62aed2e4cb7a5dd0c223801d6bcab28f9ba1dd37850b487a357c7d24f7bfb",
+    "result": {
+      "title": "The Venetian Carnival",
+      "target": "to",
+      "game": "CarnivalWorks.FactoryWalk",
+      "bsp": {
+        "zones": 4,
+        "surfaces": 2016,
+        "nodes": 4841,
+        "lightmaps": 2005,
+        "reachspecs": 0
+      },
+      "native_build_seconds": 11.779,
+      "wall_seconds": 45.868,
+      "readback_sha256": "e396446720c546ae61722e13d4d87c323b044ca22ff54a0b4f97bfc301117d1a",
+      "client_sha256": "03e2900bdc7848ad6b86d3171f19e25a8e395faafbd9ee4fd9f5c30f6a2d4dbe"
+    }
+  },
+  {
+    "group": "E02",
+    "label": "venice native client",
+    "source_sha256": "45752ffbbef2bde11d7dd3f47ba514cf121c722fbd9131652b1f17bb061e370d",
+    "result": {
+      "map_sha256": "a3d24753d6d9fd17621e7616b6f7d37cad9d891dd085f3fe3394b86391116223",
+      "checks": 15,
+      "failed": 0,
+      "events": [
+        "ScriptLog: FACTORY QA True dry physical spawn",
+        "ScriptLog: FACTORY QA True signature mesh resolved",
+        "ScriptLog: FACTORY QA True signature mesh animation active",
+        "ScriptLog: FACTORY QA True canal water volume",
+        "ScriptLog: FACTORY QA True dry quay",
+        "ScriptLog: FACTORY QA True floor under camera 1",
+        "ScriptLog: FACTORY QA True camera capsule clearance 1",
+        "ScriptLog: FACTORY QA True floor under camera 2",
+        "ScriptLog: FACTORY QA True camera capsule clearance 2",
+        "ScriptLog: FACTORY QA True floor under camera 3",
+        "ScriptLog: FACTORY QA True camera capsule clearance 3",
+        "ScriptLog: FACTORY QA True floor under camera 4",
+        "ScriptLog: FACTORY QA True camera capsule clearance 4",
+        "ScriptLog: FACTORY QA True signature animation advances in the real client",
+        "ScriptLog: FACTORY QA True gondola traverses the actual canal",
+        "ScriptLog: FACTORY QA COMPLETE checks=15 failed=0"
+      ],
+      "client_exit": 0
+    }
+  },
+  {
+    "group": "E02",
+    "label": "toys native build",
+    "source_sha256": "5b6fc6cf2c03613ac990feade63b3ebb915d957a2fd05c0f6043ddb1373a5faf",
+    "result": {
+      "title": "The Clockwork Toy Factory",
+      "target": "ut",
+      "game": "ToyWorks.FactoryWalk",
+      "bsp": {
+        "zones": 3,
+        "surfaces": 861,
+        "nodes": 2120,
+        "lightmaps": 850,
+        "reachspecs": 34
+      },
+      "native_build_seconds": 5.832,
+      "wall_seconds": 42.952,
+      "readback_sha256": "89090e39a4e09499be2cac1d31e3705469315ebdd7230cd616c3348aa60b324b",
+      "client_sha256": "03e2900bdc7848ad6b86d3171f19e25a8e395faafbd9ee4fd9f5c30f6a2d4dbe"
+    }
+  },
+  {
+    "group": "E02",
+    "label": "toys native client",
+    "source_sha256": "a9017bdcffe228176698bb523c0cbe9d4919351a0b4f0bc9629597cf9c152096",
+    "result": {
+      "map_sha256": "3c8cee7d9cd208ba79764f38d30905eaee20ba85352a992968090cf1b16665a0",
+      "checks": 16,
+      "failed": 0,
+      "events": [
+        "ScriptLog: FACTORY QA True dry physical spawn",
+        "ScriptLog: FACTORY QA True signature mesh resolved",
+        "ScriptLog: FACTORY QA True signature mesh animation active",
+        "ScriptLog: FACTORY QA True floor under camera 1",
+        "ScriptLog: FACTORY QA True camera capsule clearance 1",
+        "ScriptLog: FACTORY QA True floor under camera 2",
+        "ScriptLog: FACTORY QA True camera capsule clearance 2",
+        "ScriptLog: FACTORY QA True floor under camera 3",
+        "ScriptLog: FACTORY QA True camera capsule clearance 3",
+        "ScriptLog: FACTORY QA True floor under camera 4",
+        "ScriptLog: FACTORY QA True camera capsule clearance 4",
+        "ScriptLog: FACTORY QA True signature animation advances in the real client",
+        "ScriptLog: FACTORY QA True production lift resolved",
+        "ScriptLog: FACTORY QA True lift embark clearance",
+        "ScriptLog: FACTORY QA True toy traverses the production belt",
+        "ScriptLog: FACTORY QA True native lift carries the visitor",
+        "ScriptLog: FACTORY QA COMPLETE checks=16 failed=0"
+      ],
+      "client_exit": 0
+    }
+  },
+  {
+    "group": "E02",
+    "label": "castle native build",
+    "source_sha256": "dfa8f8825002c5f91a9a4bc7e9cffc7fab620fadfd056b446727cfadfd86e973",
+    "result": {
+      "title": "The Enchanted Castle",
+      "target": "jazz",
+      "game": "CastleWorks.FactoryWalk",
+      "bsp": {
+        "MAP\tBRUSHES": 278,
+        "MAP\tZONES": 2,
+        "BSP\tPOLYS": 1750,
+        "BSP\tNODES": 4206
+      },
+      "native_build_seconds": 6.196,
+      "wall_seconds": 20.463,
+      "readback_sha256": "dc2f05b531f3ab1803883419c213c2267e74cde94c7661ceda532ea0887ffe79",
+      "client_sha256": "58946f5212c4e5987fec3776c3189fdd8120bc5cbbae5f8395a368ef35f252d5"
+    }
+  },
+  {
+    "group": "E02",
+    "label": "castle native client",
+    "source_sha256": "38aa4c2012250d779694cbf54dc720c12ca28e65abb156e080e4d6b2ca2b947b",
+    "result": {
+      "map_sha256": "bcae5924f6e3b5818d10cf51d5e03cbdd8b2805233581c6d42c4991181c69850",
+      "checks": 15,
+      "failed": 0,
+      "events": [
+        "ScriptLog: FACTORY QA True dry physical spawn",
+        "ScriptLog: FACTORY QA True signature mesh resolved",
+        "ScriptLog: FACTORY QA True signature mesh animation active",
+        "ScriptLog: FACTORY QA True floor under camera 1",
+        "ScriptLog: FACTORY QA True camera capsule clearance 1",
+        "ScriptLog: FACTORY QA True floor under camera 2",
+        "ScriptLog: FACTORY QA True camera capsule clearance 2",
+        "ScriptLog: FACTORY QA True floor under camera 3",
+        "ScriptLog: FACTORY QA True camera capsule clearance 3",
+        "ScriptLog: FACTORY QA True floor under camera 4",
+        "ScriptLog: FACTORY QA True camera capsule clearance 4",
+        "ScriptLog: FACTORY QA True signature animation advances in the real client",
+        "ScriptLog: FACTORY QA True moving stair resolved",
+        "ScriptLog: FACTORY QA True stair embark clearance",
+        "ScriptLog: FACTORY QA True native stair carries the visitor",
+        "ScriptLog: FACTORY QA COMPLETE checks=15 failed=0"
+      ],
+      "client_exit": 0
+    }
+  },
+  {
+    "group": "E03",
+    "label": "venice compiled browser capture",
+    "source_sha256": "ac64c30acea63147f4b0552764ea9c3f8a058772232f45e4a6535f6ee5ef1776",
+    "result": {
+      "engine": "469e",
+      "native_map_sha256": "a3d24753d6d9fd17621e7616b6f7d37cad9d891dd085f3fe3394b86391116223",
+      "bsp_capture_sha256": "f4bd13cfac87fa0d2e6f6b0949e5174b3d1ef394a1df5fc70275fb58b6b44ab1",
+      "t3d_readback_sha256": "e396446720c546ae61722e13d4d87c323b044ca22ff54a0b4f97bfc301117d1a",
+      "bsp": {
+        "nodes": 4841,
+        "surfaces": 2016,
+        "zones": 4,
+        "lightmaps": 2005,
+        "facesWithVertices": 4841,
+        "separateSkyFaces": 61
+      },
+      "triangle_count": 12701,
+      "unmapped_classes": {
+        "WaterZone": 1
+      }
+    }
+  },
+  {
+    "group": "E03",
+    "label": "venice-desktop",
+    "source_sha256": "831c0ee7f90710b1ef0537a6cf555fca001a5262986a5f5e5b598b3cafeced7d",
+    "result": {
+      "world": "venice",
+      "profile": "desktop",
+      "checks": [
+        "static page and assets loaded",
+        "native spawn has BSP floor",
+        "enter responds to actual browser input",
+        "correct controls are visible",
+        "real input moves the player on the floor",
+        "Gondola0 follows source motion",
+        "Gondola1 follows source motion",
+        "MaskDisplay0 plays vertex frames",
+        "mask atelier entrance is traversable",
+        "canal bridge is traversable",
+        "ordinary preview exposes no fixture controls",
+        "static requests stay local and produce no errors"
+      ],
+      "metrics": {
+        "readyMs": 1792.6000000238419,
+        "bytes": 2592172,
+        "requests": 33,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+        "canvas": [
+          1280,
+          800
+        ],
+        "frameMs": 66.69999999999982
+      },
+      "status": "passed"
+    }
+  },
+  {
+    "group": "E03",
+    "label": "venice-mobile",
+    "source_sha256": "4e611b01616b5fdd9d462289511ff144769bc97178870bea128f5f2dbb10357e",
+    "result": {
+      "world": "venice",
+      "profile": "mobile",
+      "checks": [
+        "static page and assets loaded",
+        "native spawn has BSP floor",
+        "enter responds to actual browser input",
+        "correct controls are visible",
+        "real input moves the player on the floor",
+        "touch drag rotates the camera",
+        "Gondola0 follows source motion",
+        "Gondola1 follows source motion",
+        "MaskDisplay0 plays vertex frames",
+        "mask atelier entrance is traversable",
+        "canal bridge is traversable",
+        "ordinary preview exposes no fixture controls",
+        "static requests stay local and produce no errors"
+      ],
+      "metrics": {
+        "readyMs": 1635.199999988079,
+        "bytes": 2592172,
+        "requests": 33,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+        "canvas": [
+          585,
+          1266
+        ],
+        "frameMs": 50
+      },
+      "status": "passed"
+    }
+  },
+  {
+    "group": "E03",
+    "label": "toys compiled browser capture",
+    "source_sha256": "a36d0db3a75618763173a230647b11efd56ed01e72695e0abef0483ceb361dcc",
+    "result": {
+      "engine": "469e",
+      "native_map_sha256": "3c8cee7d9cd208ba79764f38d30905eaee20ba85352a992968090cf1b16665a0",
+      "bsp_capture_sha256": "1e3450a7e3fe8abfdbb5aa37dfa5e9908dc4534a2ec64cf28aa00d30f0c7e4e1",
+      "t3d_readback_sha256": "89090e39a4e09499be2cac1d31e3705469315ebdd7230cd616c3348aa60b324b",
+      "bsp": {
+        "nodes": 2120,
+        "surfaces": 861,
+        "zones": 3,
+        "lightmaps": 850,
+        "facesWithVertices": 2120,
+        "separateSkyFaces": 25
+      },
+      "triangle_count": 5266,
+      "unmapped_classes": {}
+    }
+  },
+  {
+    "group": "E03",
+    "label": "toys-desktop",
+    "source_sha256": "7b341b90a90c6e30875f1b353c43ae3b03221426fe62237ca466f62864554ed7",
+    "result": {
+      "world": "toys",
+      "profile": "desktop",
+      "checks": [
+        "static page and assets loaded",
+        "native spawn has BSP floor",
+        "enter responds to actual browser input",
+        "correct controls are visible",
+        "real input moves the player on the floor",
+        "MovingBeltStrip0 follows source motion",
+        "ToyInProduction0 follows source motion",
+        "RobotArm0 plays vertex frames",
+        "GantryLift has solid support",
+        "GantryLift transports a standing player",
+        "ordinary preview exposes no fixture controls",
+        "static requests stay local and produce no errors"
+      ],
+      "metrics": {
+        "readyMs": 1619.699999988079,
+        "bytes": 1605434,
+        "requests": 36,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+        "canvas": [
+          1280,
+          800
+        ],
+        "frameMs": 50.100000000000364
+      },
+      "status": "passed"
+    }
+  },
+  {
+    "group": "E03",
+    "label": "toys-mobile",
+    "source_sha256": "eef573d1dfe7ccef5376879fdd8c6313495cc595b3a357a389df746219b7dade",
+    "result": {
+      "world": "toys",
+      "profile": "mobile",
+      "checks": [
+        "static page and assets loaded",
+        "native spawn has BSP floor",
+        "enter responds to actual browser input",
+        "correct controls are visible",
+        "real input moves the player on the floor",
+        "touch drag rotates the camera",
+        "MovingBeltStrip0 follows source motion",
+        "ToyInProduction0 follows source motion",
+        "RobotArm0 plays vertex frames",
+        "GantryLift has solid support",
+        "GantryLift transports a standing player",
+        "ordinary preview exposes no fixture controls",
+        "static requests stay local and produce no errors"
+      ],
+      "metrics": {
+        "readyMs": 1730.8999999761581,
+        "bytes": 1605434,
+        "requests": 36,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+        "canvas": [
+          585,
+          1266
+        ],
+        "frameMs": 50.100000000000364
+      },
+      "status": "passed"
+    }
+  },
+  {
+    "group": "E03",
+    "label": "castle compiled browser capture",
+    "source_sha256": "2591d364ca9e95f1f0c61c3f23127690702da926e29ec2f71d1394a7302e209a",
+    "result": {
+      "engine": "jazz400",
+      "native_map_sha256": "bcae5924f6e3b5818d10cf51d5e03cbdd8b2805233581c6d42c4991181c69850",
+      "bsp_capture_sha256": "ca2622935ad0d0c56bd226a9b06a76c3756a3609814414863587db6995014425",
+      "t3d_readback_sha256": "dc2f05b531f3ab1803883419c213c2267e74cde94c7661ceda532ea0887ffe79",
+      "bsp": {
+        "nodes": 4206,
+        "surfaces": 1750,
+        "zones": 3,
+        "lightmaps": 1739,
+        "facesWithVertices": 4204,
+        "separateSkyFaces": 22
+      },
+      "triangle_count": 11001,
+      "unmapped_classes": {}
+    }
+  },
+  {
+    "group": "E03",
+    "label": "castle-desktop",
+    "source_sha256": "715c27b710237bca6e9efed35f0fe4a82ad4bf1fc427d0750ed726a105f52f80",
+    "result": {
+      "world": "castle",
+      "profile": "desktop",
+      "checks": [
+        "static page and assets loaded",
+        "native spawn has BSP floor",
+        "enter responds to actual browser input",
+        "correct controls are visible",
+        "real input moves the player on the floor",
+        "TowerStar0 plays vertex frames",
+        "GardenWisp0 plays vertex frames",
+        "HiddenCrown plays vertex frames",
+        "MoonStair has solid support",
+        "MoonStair transports a standing player",
+        "LibraryBookcase opens when bumped and reveals passage",
+        "ordinary preview exposes no fixture controls",
+        "static requests stay local and produce no errors"
+      ],
+      "metrics": {
+        "readyMs": 1577.300000011921,
+        "bytes": 2346233,
+        "requests": 31,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+        "canvas": [
+          1280,
+          800
+        ],
+        "frameMs": 83.40000000000055
+      },
+      "status": "passed"
+    }
+  },
+  {
+    "group": "E03",
+    "label": "castle-mobile",
+    "source_sha256": "30032331544451e080563acc8998762587fcc2be6668c9265999af9ee58fa02c",
+    "result": {
+      "world": "castle",
+      "profile": "mobile",
+      "checks": [
+        "static page and assets loaded",
+        "native spawn has BSP floor",
+        "enter responds to actual browser input",
+        "correct controls are visible",
+        "real input moves the player on the floor",
+        "touch drag rotates the camera",
+        "TowerStar0 plays vertex frames",
+        "GardenWisp0 plays vertex frames",
+        "HiddenCrown plays vertex frames",
+        "MoonStair has solid support",
+        "MoonStair transports a standing player",
+        "LibraryBookcase opens when bumped and reveals passage",
+        "ordinary preview exposes no fixture controls",
+        "static requests stay local and produce no errors"
+      ],
+      "metrics": {
+        "readyMs": 1584.1000000238419,
+        "bytes": 2346233,
+        "requests": 31,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+        "canvas": [
+          585,
+          1266
+        ],
+        "frameMs": 66.70000000000073
+      },
+      "status": "passed"
+    }
+  },
+  {
+    "group": "E03",
+    "label": "festival compiled browser capture",
+    "source_sha256": "bcb92df15b5e7b4bc3d262628e87e918f61a7fb8913604bb4e1fe6cbfb1db7ee",
+    "result": {
+      "engine": "469e",
+      "native_map_sha256": "509e5efd2012695bf820aebbde79d36e5ca2f3b60c893f92350adfacc28f1296",
+      "bsp_capture_sha256": "6eff0f5d58aae3a88ebf491bcbd8d629cff13f98d0eb5e39fe5600e08842847a",
+      "t3d_readback_sha256": "72b61de8f98ba5c0277e86e08bde5903b4e751ab4f6de2d7e7762a9705a7fe89",
+      "bsp": {
+        "nodes": 8755,
+        "surfaces": 4998,
+        "zones": 5,
+        "lightmaps": 4987,
+        "facesWithVertices": 8755,
+        "separateSkyFaces": 40
+      },
+      "triangle_count": 22196,
+      "unmapped_classes": {
+        "WaterZone": 1,
+        "BlockAll": 1,
+        "FestivalSoundscape": 3
+      }
+    }
+  },
+  {
+    "group": "E03",
+    "label": "festival-desktop",
+    "source_sha256": "909014b0dd1f9ff1fb0d12e12038638398a18210f82c9853a5f4375ff4bf0e62",
+    "result": {
+      "world": "festival",
+      "profile": "desktop",
+      "checks": [
+        "static page and assets loaded",
+        "native spawn has BSP floor",
+        "enter responds to actual browser input",
+        "correct controls are visible",
+        "real input moves the player on the floor",
+        "ParadeFloat0 follows source motion",
+        "BridgeLight00 plays vertex frames",
+        "BellArmillary toggles with use input",
+        "dragon starts in flight",
+        "dragon lands on its timed circuit",
+        "dragon platform has collidable deck",
+        "dragon carries a player after departure",
+        "ordinary preview exposes no fixture controls",
+        "static requests stay local and produce no errors"
+      ],
+      "metrics": {
+        "readyMs": 2188.300000011921,
+        "bytes": 4932451,
+        "requests": 95,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+        "canvas": [
+          1280,
+          800
+        ],
+        "frameMs": 66.79999999999927
+      },
+      "status": "passed"
+    }
+  },
+  {
+    "group": "E03",
+    "label": "festival-mobile",
+    "source_sha256": "5ed1b6060fb23006262a70263b7b5d4a2ab9033edade40697d55aac953f3a298",
+    "result": {
+      "world": "festival",
+      "profile": "mobile",
+      "checks": [
+        "static page and assets loaded",
+        "native spawn has BSP floor",
+        "enter responds to actual browser input",
+        "correct controls are visible",
+        "real input moves the player on the floor",
+        "touch drag rotates the camera",
+        "ParadeFloat0 follows source motion",
+        "BridgeLight00 plays vertex frames",
+        "BellArmillary toggles with use input",
+        "dragon starts in flight",
+        "dragon lands on its timed circuit",
+        "dragon platform has collidable deck",
+        "dragon carries a player after departure",
+        "ordinary preview exposes no fixture controls",
+        "static requests stay local and produce no errors"
+      ],
+      "metrics": {
+        "readyMs": 2250.300000011921,
+        "bytes": 4932451,
+        "requests": 95,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+        "canvas": [
+          585,
+          1266
+        ],
+        "frameMs": 66.69999999999982
+      },
+      "status": "passed"
+    }
+  },
+  {
+    "group": "E04",
+    "label": "festival-desktop",
+    "source_sha256": "85b08561f2a5ab2b9e4f68418ce783826bee56a9335326f05b714d576fe5c5ca",
+    "result": {
+      "world": "festival",
+      "profile": "desktop",
+      "checks": [
+        "landing page fits the viewport",
+        "primary play action explains installation",
+        "player navigation contains Home, Worlds, Downloads and About",
+        "self-hosted arena typeface and Codex tagline",
+        "new factory emblem and Agent Ludens footer link",
+        "skip link is visually hidden before focus",
+        "skip link stays hidden without the external stylesheet",
+        "skip link is revealed on keyboard focus without external CSS",
+        "keyboard starts at the skip link",
+        "skip link focuses the main content",
+        "hero screenshot opens at full resolution",
+        "world archive shows one released world and a dated entry",
+        "only cleared downloads have a live control",
+        "About and footer both reach research",
+        "actual homepage call to action opens the branded playable viewer",
+        "static page and assets loaded",
+        "native spawn has BSP floor",
+        "enter responds to actual browser input",
+        "correct controls are visible",
+        "real input moves the player on the floor",
+        "jump works with the actual browser control",
+        "ParadeFloat0 follows source motion",
+        "BridgeLight00 plays vertex frames",
+        "tea-house interior is traversable",
+        "BellArmillary toggles with use input",
+        "dragon starts in flight",
+        "dragon lands on its timed circuit",
+        "dragon platform has collidable deck",
+        "Dragon Landing sends the player to a solid roof",
+        "player jumps from the public landing shortcut onto the dragon",
+        "dragon carries a player after departure",
+        "ordinary preview exposes no fixture controls",
+        "static requests stay local and produce no errors"
+      ],
+      "metrics": {
+        "readyMs": 1934.3999999761581,
+        "bytes": 4430206,
+        "requests": 97,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+        "canvas": [
+          1280,
+          800
+        ],
+        "frameMs": 150.10000000000036
+      },
+      "status": "passed"
+    }
+  },
+  {
+    "group": "E04",
+    "label": "festival-mobile",
+    "source_sha256": "690640bf0d7d9038f2616dc607e31390da50858f54e075a103998337a9d2e6f5",
+    "result": {
+      "world": "festival",
+      "profile": "mobile",
+      "checks": [
+        "landing page fits the viewport",
+        "primary play action explains installation",
+        "player navigation contains Home, Worlds, Downloads and About",
+        "self-hosted arena typeface and Codex tagline",
+        "new factory emblem and Agent Ludens footer link",
+        "skip link is visually hidden before focus",
+        "hero screenshot opens at full resolution",
+        "mobile screenshot gallery swipes horizontally",
+        "world archive shows one released world and a dated entry",
+        "only cleared downloads have a live control",
+        "About and footer both reach research",
+        "actual homepage call to action opens the branded playable viewer",
+        "static page and assets loaded",
+        "native spawn has BSP floor",
+        "enter responds to actual browser input",
+        "correct controls are visible",
+        "centered movement stick has a dead zone",
+        "real input moves the player on the floor",
+        "jump works with the actual browser control",
+        "partial stick deflection gives sub-run speed",
+        "movement stops when the stick is released",
+        "touch beginning outside the visible ring starts movement",
+        "touch drag rotates the camera",
+        "ParadeFloat0 follows source motion",
+        "BridgeLight00 plays vertex frames",
+        "tea-house interior is traversable",
+        "BellArmillary toggles with use input",
+        "dragon starts in flight",
+        "dragon lands on its timed circuit",
+        "dragon platform has collidable deck",
+        "Dragon Landing sends the player to a solid roof",
+        "player jumps from the public landing shortcut onto the dragon",
+        "dragon carries a player after departure",
+        "ordinary preview exposes no fixture controls",
+        "static requests stay local and produce no errors"
+      ],
+      "metrics": {
+        "readyMs": 1927.300000011921,
+        "bytes": 4430206,
+        "requests": 97,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+        "canvas": [
+          585,
+          1266
+        ],
+        "frameMs": 100.10000000000036
+      },
+      "status": "passed"
+    }
+  },
+  {
+    "group": "E05",
+    "label": "christmas-desktop",
+    "source_sha256": "2bc43ff5c87987fbaf4ed1f2a3ad0cc6c0f518a603cd697a0883c679e3667d30",
+    "result": {
+      "profile": "desktop",
+      "checks": [
+        "all collection illustrations and preview images loaded",
+        "all three World Select links are present",
+        "northwatch native BSP and spawn loaded",
+        "northwatch entered and grounded",
+        "northwatch actual input moved the player",
+        "aurora native BSP and spawn loaded",
+        "aurora entered and grounded",
+        "aurora actual input moved the player",
+        "lanternroot native BSP and spawn loaded",
+        "lanternroot entered and grounded",
+        "lanternroot actual input moved the player",
+        "northwatch → lanternroot settles at the right arrival",
+        "lanternroot → northwatch settles at the right arrival",
+        "northwatch → aurora settles at the right arrival",
+        "aurora → northwatch settles at the right arrival",
+        "original bunny statue decoded",
+        "soft leaves slow descent and allow a jump",
+        "walk into the pine chute and reach the forest floor",
+        "market canopy launches the player on descent",
+        "browser reports no startup exceptions"
+      ]
+    }
+  },
+  {
+    "group": "E05",
+    "label": "christmas-mobile",
+    "source_sha256": "95fbd1c6fd8ffee675b9bce03eaa90cc0ed21af7efc5f6427e0858a425b92c9a",
+    "result": {
+      "profile": "mobile",
+      "checks": [
+        "all collection illustrations and preview images loaded",
+        "collection fits the mobile viewport",
+        "all three World Select links are present",
+        "all play buttons are visible above the fold at 390 × 844",
+        "northwatch native BSP and spawn loaded",
+        "northwatch entered and grounded",
+        "northwatch actual input moved the player",
+        "aurora native BSP and spawn loaded",
+        "aurora entered and grounded",
+        "aurora actual input moved the player",
+        "lanternroot native BSP and spawn loaded",
+        "lanternroot entered and grounded",
+        "lanternroot actual input moved the player",
+        "browser reports no startup exceptions"
+      ]
+    }
+  },
+  {
+    "group": "E05",
+    "label": "December 1 sitemap and public world receipt",
+    "source_sha256": "5730da007a1666b88106273bcaf98a66ed781155195e1a683099d6c0c10022ed",
+    "result": {
+      "representations": 216,
+      "selected_http_files": [
+        {
+          "file": "archive.json",
+          "sha256": "54ff5203eaaef79c9a7f7422b97aa1b0aab5a4c1c573ddcbbcada9943d2a7ba3",
+          "bytes": 2844
+        },
+        {
+          "file": "index.html",
+          "sha256": "3112e5fa88be15025ddf3924debca4e711c77b99e3b0f6ab01af426d1aba5e6a",
+          "bytes": 4522
+        },
+        {
+          "file": "jazz400/index.html",
+          "sha256": "42ce6e92f0953071eebb83104a373d7e7c2277359470775216cbe081ce77aa03",
+          "bytes": 5218
+        },
+        {
+          "file": "jazz400/worlds/aurora/index.html",
+          "sha256": "f3be6c6d2f3f24e96aabb737e203b0821bf74a37f34e0bbb0c7149d6dbffb683",
+          "bytes": 2523
+        },
+        {
+          "file": "jazz400/worlds/lanternroot/index.html",
+          "sha256": "a016ff46f985d7b67c4e4c9450a34143ec1e4c8297f2cc35575c3580e9fbd47c",
+          "bytes": 2520
+        },
+        {
+          "file": "jazz400/worlds/northwatch/index.html",
+          "sha256": "adb3280449df082b5ef1c2254ab198205b95eb9f13c4c7e69074f0204690796c",
+          "bytes": 2571
+        },
+        {
+          "file": "research/index.html",
+          "sha256": "5d62abbab4b93a50153a68e2f80338fb1e1bba43c93578c621de7c405817f9d7",
+          "bytes": 4757
+        },
+        {
+          "file": "robots.txt",
+          "sha256": "68396585a30ce05de89fe289cbaa6bc143e630f0a4953e43da8f9376e01428d0",
+          "bytes": 72
+        },
+        {
+          "file": "sitemap.xml",
+          "sha256": "c0dd63d8fa1ee2d654860f28f44e5eae202ec71ed9797e2b22ce727c09cd212e",
+          "bytes": 740
+        },
+        {
+          "file": "worlds/festival/index.html",
+          "sha256": "d7098f4d27021ff2e8d272332b4f2e12f3b31f9072d8cc5c623bfa813baa7137",
+          "bytes": 1884
+        }
+      ]
+    }
+  },
+  {
+    "group": "E05",
+    "label": "Public Jazz launch test profile",
+    "source_sha256": "115806da83e70b8354b4ac2bbb74b3e2a528f7471b340fe3522b0b1ebd3a7d78",
+    "result": {
+      "url": "https://agentmapfactory.com/jazz400/",
+      "deployment": "5f48fd61-c840-4d27-bdcb-ab6a8df59afc",
+      "browserChecks": {
+        "desktop": 20,
+        "mobile": 14
+      },
+      "mobileMode": "Edge touch emulation",
+      "httpRepresentations": 214,
+      "nativeRuntimeIncluded": false
+    }
+  }
+]
