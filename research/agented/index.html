@@ -37,8 +37,36 @@
     </div>
     <figure class="hero-image"><img alt="Snow and aurora above the Aurora Observatory courtyard" src="evidence/figures/aurora-courtyard.png"><figcaption>The Aurora Observatory · native Jazz400 client</figcaption></figure>
   </header>
+
+    <section class="lineage" id="research-lineage" aria-labelledby="lineage-title">
+      <header>
+        <p class="kicker">Programme update · <time datetime="2026-12-01">1 December 2026</time></p>
+        <h2 id="lineage-title">From SpawnMap.ai to AgentMapFactory</h2>
+        <p>Raynor Eissens leads this independent research programme in collaboration with OpenAI Codex. The original v0.1 report follows below. This update records the subsequent experiments and public demonstrations.</p>
+      </header>
+      <ol class="lineage-steps">
+        <li><span>August 2026</span><strong>SpawnMap.ai</strong><p>Visual references and bounded edits to a Tactical Ops map, with native package inspection and sampled bot telemetry.</p><a href="evidence/records/spawnmap-provenance.json">Map provenance</a> · <a href="evidence/records/spawnmap-runtime.json">Runtime receipt</a></li>
+        <li><span>28–29 November 2026</span><strong>AgentEd</strong><p>Programmatic native UE1 editing, saved-level readback and targeted validation. The editor breakthrough occurred on 28 November. The v0.1 report was published on 29 November.</p><a href="#abstract">Read v0.1</a> · <a href="evidence.html">Evidence register</a></li>
+        <li><span>30 November–1 December 2026</span><strong>AgentMapFactory</strong><p>Established 30 November. Follow-on work tested separate native editions for Unreal Tournament 469e, Tactical Ops 3.4 Fixed Pack and Jazz400. The Universal Browser Export Test used one packager and viewer across four fixtures. The public launch followed on 1 December.</p><a href="https://agentmapfactory.com/research/">Factory research</a> · <a href="https://agentmapfactory.com/archive.json">Dated release manifest</a></li>
+      </ol>
+      <div class="lineage-detail">
+        <h3>What the follow-on tests covered</h3>
+        <p>Native clients exercised a shared festival design and its rideable dragon. The three-world generalization challenge separately built Venetian Carnival, Clockwork Toy Factory and Enchanted Castle from distinct briefs. Selected native checks passed 15/15, 16/16 and 15/15. The festival’s current capsule audit recorded one failing approach in each target. Browser physics and lighting are adapted, and full native gameplay parity remains unverified.</p>
+        <h3>Play the public demonstrations</h3>
+        <ul class="lineage-links">
+          <li><a href="https://agentmapfactory.com/worlds/festival/">Chinese Artifact Parade</a></li>
+          <li><a href="https://agentmapfactory.com/jazz400/">Jazz400 Christmas Collection</a></li>
+          <li><a href="https://agentmapfactory.com/jazz400/worlds/northwatch/">Northwatch Christmas Square</a></li>
+          <li><a href="https://agentmapfactory.com/jazz400/worlds/aurora/">The Aurora Observatory</a></li>
+          <li><a href="https://agentmapfactory.com/jazz400/worlds/lanternroot/">Lanternroot Forest</a></li>
+        </ul>
+        <h3>Publication history</h3>
+        <p><strong>v0.1 · 29 November 2026.</strong> Latest published edition verified on 1 December 2026. <a href="https://doi.org/10.5281/zenodo.24650089">Version DOI 10.5281/zenodo.24650089</a> · <a href="https://doi.org/10.5281/zenodo.24650088">Series DOI and version history</a> · <a href="https://github.com/vw5hwbngy4-debug/agented-research/tree/v0.1">GitHub v0.1</a> · <a href="../library/papers/24650089.html">Full-text library edition</a>.</p>
+        <p><strong>v0.2 · In preparation.</strong> Native portability, independent briefs, browser export and the public launch. The dated links above document the programme’s chronology. Comparative priority across other projects remains open.</p>
+      </div>
+    </section>
     <div class="reading with-side">
-      <nav aria-label="On this page" class="toc"><a href="#abstract">Abstract</a><a href="#1-spawnmap-ai-and-the-route-to-native-control">1. SpawnMap.ai and the route to native control</a><a href="#2-editor-discovery-and-first-native-writes">2. Editor discovery and first native writes</a><a href="#3-native-levels-automated-playtesting-and-correction">3. Native levels, automated playtesting and correction</a><a href="#4-inside-out-environmental-design">4. Inside-Out Environmental Design</a><a href="#5-dynamic-traversal-in-jazz400">5. Dynamic traversal in Jazz400</a><a href="#6-follow-on-gameplay-and-multiplayer">6. Follow-on gameplay and multiplayer</a><a href="#7-evidence-and-reproducibility">7. Evidence and reproducibility</a><a href="#figure-and-rights">Figure and rights</a></nav>
+      <nav aria-label="On this page" class="toc"><a href="#research-lineage">Research lineage and playable worlds</a><a href="#abstract">Abstract</a><a href="#1-spawnmap-ai-and-the-route-to-native-control">1. SpawnMap.ai and the route to native control</a><a href="#2-editor-discovery-and-first-native-writes">2. Editor discovery and first native writes</a><a href="#3-native-levels-automated-playtesting-and-correction">3. Native levels, automated playtesting and correction</a><a href="#4-inside-out-environmental-design">4. Inside-Out Environmental Design</a><a href="#5-dynamic-traversal-in-jazz400">5. Dynamic traversal in Jazz400</a><a href="#6-follow-on-gameplay-and-multiplayer">6. Follow-on gameplay and multiplayer</a><a href="#7-evidence-and-reproducibility">7. Evidence and reproducibility</a><a href="#figure-and-rights">Figure and rights</a></nav>
       <article><h2 id="abstract">Abstract</h2>
 <p>AgentEd gave Codex programmatic control of original Unreal Engine 1 editor technology on Windows. A separate worker opened an existing Jazz Jackrabbit 3D level, added solid geometry, rebuilt derived data and saved a native level package. A fresh process reopened the package and a separate UCC process exported the saved geometry. Subsequent work produced native levels for Jazz Jackrabbit 3D and Tactical Ops 3.4, compared intended changes with serialized results and used in-client measurements to locate and correct defects. This report records the first breakthrough and the immediately following traversal and multiplayer experiments. It combines versioned technical evidence with first-person playtest reports from one researcher.</p>
 <h2 id="1-spawnmap-ai-and-the-route-to-native-control">1. SpawnMap.ai and the route to native control</h2>
