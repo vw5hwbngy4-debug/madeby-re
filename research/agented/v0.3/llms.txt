@@ -1,0 +1,6 @@
+# AgentEd v0.3
+
+- [Article](https://madeby.re/research/agented/v0.3/)
+- [Markdown](https://madeby.re/research/agented/v0.3/research.md)
+- [Paris Atlas](https://agentmapfactory.com/research/paris/)
+- [Research repository](https://github.com/vw5hwbngy4-debug/agented-research/tree/main/versions/v0.3)

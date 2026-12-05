@@ -32,3 +32,8 @@ Other public projects include [AgentWishes](https://agentwishes.com/), [AgentDra
 - [Localizations](https://madeby.re/localizations/)
 - [Earlier work](https://madeby.re/archive/)
 - [About](https://madeby.re/about/)
+
+## AgentEd v0.3
+
+- [Paris World Engineering Atlas](https://madeby.re/research/agented/v0.3/)
+- [Discovery catalogue](https://agentmapfactory.com/research/paris/discoveries.json)
