@@ -3,7 +3,23 @@
 MadeBy.re is the portfolio of Raynor Eissens, an independent maker and researcher.
 Canonical: https://madeby.re/
 
+## Flagship project · Paris — Eiffel Tower in Unreal Engine 1
+
+Raynor Eissens directed and playtested an AI-built reconstruction of the Eiffel Tower and its Paris surroundings for Tactical Ops 3.4. OpenAI Codex built the native level through AgentEd’s UnrealEd pipeline for Agent Map Factory, part of Agent Ludens.
+First preserved native build: 3 December 2026 (R0, independently read back).
+Public browser, documentary and AgentEd v0.3 research release: 6 December 2026, Europe/Amsterdam.
+The project uses Unreal Engine 1 and Tactical Ops 3.4. Gustave Eiffel’s historical construction drawings informed the reconstruction. The documented native map has functioning elevators, accessible platforms and interiors. The public browser edition is an adaptation.
+
+- [Native project, screenshots and gameplay documentary](https://agentmapfactory.com/worlds/paris/project/)
+- [Playable browser edition](https://agentmapfactory.com/worlds/paris/)
+- [Paris World Engineering Atlas](https://agentmapfactory.com/research/paris/)
+- [AgentEd v0.3 research](https://madeby.re/research/agented/v0.3/)
+- [Project identity, dates and evidence in JSON](https://agentmapfactory.com/paris-project.json)
+
 ## Latest technical report
+
+- [AgentEd v0.3 · Paris World Engineering Atlas](https://madeby.re/research/agented/v0.3/), published 6 December 2026.
+- Earlier edition
 
 - [AgentEd v0.2](https://madeby.re/research/agented/v0.2/), published 1 December 2026. Native UE1 portability across Unreal Tournament, Tactical Ops and Jazz400, Universal Browser Export, and the public AgentMapFactory launch.
 - [Evidence register](https://madeby.re/research/agented/v0.2/evidence.html) and [version DOI](https://doi.org/10.5281/zenodo.24721329).
