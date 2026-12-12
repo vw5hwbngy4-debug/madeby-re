@@ -2,7 +2,14 @@
 
 Canonical site: https://madeby.re/research/
 
-## Latest release — 19 November 2026
+## AgentBurst · 12 December 2026
+AgentBurst: An LLM Agent Completes Battle Training in Phantasy Star Online Blue Burst
+On 12 December 2026, OpenAI Codex guided TestBot through Battle Training in the native Phantasy Star Online Blue Burst client. Kireek fought alongside it. The Hunter’s Guild paid 500 Meseta. Single private local run with prior briefing and NPC support. Historical priority remains open.
+- Report: https://doi.org/10.5281/zenodo.25134453
+- Evidence: https://agentburst.blue/research
+- Recording: https://youtu.be/L-LWGyitctA
+
+## Previous release — 19 November 2026
 - The Raynor Stack: https://madeby.re/research/raynor-stack/
   Sequence: Time → Attention → AI → Warmth → Ambience → Aura → Field.
   Core clarification: the layers are cumulative; each layer changes how the earlier layers are experienced.

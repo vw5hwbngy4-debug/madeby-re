@@ -117,3 +117,10 @@ h1, h2, h3 { font-family: Georgia, serif; font-weight: 600; letter-spacing: -.04
   .top { align-items: flex-start; justify-content: center; flex-direction: column; padding-block: .5rem }
   .footer { flex-direction: column }
 }
+
+#agentburst{border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(210px,26%) 1fr;align-items:center;gap:clamp(1.3rem,4vw,3rem);padding:2rem 0}
+#agentburst img{width:100%;border-radius:.5rem}
+#agentburst h2{font-size:clamp(1.65rem,3vw,2.6rem);line-height:1.08;letter-spacing:-.04em;margin:.42rem 0}
+#agentburst p:not(.label){max-width:68ch;color:var(--muted);line-height:1.55;margin:.7rem 0}
+.ab-links{display:flex;flex-wrap:wrap;gap:.45rem 1.4rem;font-size:.95rem;font-weight:650}
+@media(max-width:680px){#agentburst{grid-template-columns:1fr}#agentburst img{max-width:390px}}

@@ -3,6 +3,13 @@
 MadeBy.re is the portfolio of Raynor Eissens, an independent maker and researcher.
 Canonical: https://madeby.re/
 
+## AgentBurst · 12 December 2026
+AgentBurst: An LLM Agent Completes Battle Training in Phantasy Star Online Blue Burst
+On 12 December 2026, OpenAI Codex guided TestBot through Battle Training in the native Phantasy Star Online Blue Burst client. Kireek fought alongside it. The Hunter’s Guild paid 500 Meseta. Single private local run with prior briefing and NPC support. Historical priority remains open.
+- Report: https://doi.org/10.5281/zenodo.25134453
+- Evidence: https://agentburst.blue/research
+- Recording: https://youtu.be/L-LWGyitctA
+
 ## Flagship project · Paris — Eiffel Tower in Unreal Engine 1
 
 Raynor Eissens directed and playtested an AI-built reconstruction of the Eiffel Tower and its Paris surroundings for Tactical Ops 3.4. OpenAI Codex built the native level through AgentEd’s UnrealEd pipeline for Agent Map Factory, part of Agent Ludens.
