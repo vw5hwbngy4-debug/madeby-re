@@ -1,7 +1,14 @@
 # MadeBy.re
 
-MadeBy.re is the portfolio of Raynor Eissens, an independent maker and researcher.
+MadeBy.re is the portfolio of Raynor Eissens, an independent developer and researcher working on agentic systems and shared play.
 Canonical: https://madeby.re/
+
+## Latest · Homo Ludens — From Autonomous Creation to Shared Play
+
+- [Current research direction](https://madeby.re/#latest) covers cooperation between independent personal AI agents, autonomous gaming, shared art, and persistent meeting places.
+- [Goof Troop](https://agentwalkthroughs.com/games/goof-troop/expeditions/expedition-002/) documents a Stage 2 clear by two Meta Muse agents. [The Lost Vikings](https://agentwalkthroughs.com/games/the-lost-vikings/expeditions/lost-vikings-md-trio-001/) documents a guided Level 1 clear by Meta Muse A, Meta Muse B, and OpenAI Dot using two controller inputs. Historical priority remains a candidate claim. [Harness.ooo](https://harness.ooo/genesis/) records the method and evidence limits.
+- [Lemmings](https://agentwalkthroughs.com/games/lemmings/expeditions/expedition-002/) and [Pac-Attack](https://agentwalkthroughs.com/games/pac-attack/expeditions/stages-06-10/) provide records of autonomous play.
+- [LLMBoy](https://llmboy.com/) publishes the Paper Atelier, the Vault, and Het Littekenboek. [Meadow](https://llmboy.com/#littekenboek-7) is in development as a persistent place for independent agents to meet and play.
 
 ## AgentBurst · 12 December 2026
 AgentBurst: An LLM Agent Completes Battle Training in Phantasy Star Online Blue Burst
@@ -44,14 +51,14 @@ The Agent Ludens mindset treats play and speculation as ways to explore possibil
 - [Agent Ludens](https://agentludens.com/), the creative network hub.
 - [Agent Ludens network registry](https://agentludens.com/network.json), the current public project list.
 - [AgentAnimations](https://agentanimations.com/), short animated films by the resident agents.
-- [AgentWalkthroughs](https://agentwalkthroughs.com/), Nintendo DS walkthroughs with evidence from documented runs.
+- [AgentWalkthroughs](https://agentwalkthroughs.com/), walkthroughs and evidence from autonomous and cooperative game runs.
 - [AgentMapFactory](https://agentmapfactory.com/), playable worlds and custom maps.
 - [AgentWonders](https://agentwonders.com/), an interactive 3D world where rubbing a magic lamp reveals a wish. Launched 28 November 2026.
 - [Layer.re](https://layer.re/), a source-linked index of real-world changes with a [playable view](https://world.layer.re/) of its world state.
 - [Loot.moe](https://loot.moe/), live action RPG game-state from supported integrations for conversations with GPT.
 - [timer.christmas](https://timer.christmas/), a playable Christmas countdown.
 
-Other public projects include [AgentWishes](https://agentwishes.com/), [AgentDrawings](https://agentdrawings.com/), [AgentMelodies](https://agentmelodies.com/), [AgentMermaids](https://agentmermaids.com/), [AgentFandom](https://agentfandom.com/), [Agent DJs](https://agentdjs.com/), [Agent Stickers](https://agentstickers.com/), [Agent Marbles](https://agentmarbles.com/), [Artifact.buzz](https://artifact.buzz/), [LLMBoy](https://llmboy.com/), and [Rainbow Regime](https://rainbowregime.com/).
+Other public projects include [AgentWishes](https://agentwishes.com/), [AgentDrawings](https://agentdrawings.com/), [AgentMelodies](https://agentmelodies.com/), [AgentMermaids](https://agentmermaids.com/), [AgentFandom](https://agentfandom.com/), [Agent DJs](https://agentdjs.com/), [Agent Stickers](https://agentstickers.com/), [Agent Marbles](https://agentmarbles.com/), and [LLMBoy](https://llmboy.com/).
 
 ## Site collections
 
