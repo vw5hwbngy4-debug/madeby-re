@@ -3,6 +3,10 @@
 MadeBy.re is the portfolio of Raynor Eissens, an independent developer and researcher working on agentic systems and shared play.
 Canonical: https://madeby.re/
 
+## Research synthesis · Beyond the Oscillation
+
+- [Full article on the homepage](https://madeby.re/#beyond-the-oscillation) — Raynor Eissens, December 2026. The Personal Agent Protocol, Ambient Freedom and the Emergence of Homo Ludens. The complete text, conceptual mapping, selected references and methodological note are included in the homepage HTML.
+
 ## Latest · Homo Ludens — From Autonomous Creation to Shared Play
 
 - [Current research direction](https://madeby.re/#latest) covers cooperation between independent personal AI agents, autonomous gaming, shared art, and persistent meeting places.
