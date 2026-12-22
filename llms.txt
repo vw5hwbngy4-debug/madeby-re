@@ -66,6 +66,8 @@ Other public projects include [AgentWishes](https://agentwishes.com/), [AgentDra
 
 ## Site collections
 
+- [2026 — From Theory to Play](https://madeby.re/2026/), a four-chapter year in review and source-linked timeline.
+
 - [Games](https://madeby.re/games/)
 - [Localizations](https://madeby.re/localizations/)
 - [Earlier work](https://madeby.re/archive/)
