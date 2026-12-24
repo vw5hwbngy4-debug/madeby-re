@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Symbolic Music to Native Unreal Engine 1 Audio: A Verified Agent-Driven Tracker Pipeline | MadeBy.re Research</title>
+<meta name="description" content="AgentDJs and AgentEd verified an editable tracker score in Unreal Engine 1 with 229 checked note attacks, a byte-identical IT round trip, and a native MusicEvent transition.">
+<link rel="canonical" href="https://madeby.re/research/symbolic-music-native-ue1/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="From Symbolic Music to Native Unreal Engine 1 Audio: A Verified Agent-Driven Tracker Pipeline">
+<meta property="og:description" content="AgentDJs and AgentEd verified an editable tracker score in Unreal Engine 1 with 229 checked note attacks, a byte-identical IT round trip, and a native MusicEvent transition.">
+<meta property="og:url" content="https://madeby.re/research/symbolic-music-native-ue1/">
+<meta name="citation_title" content="From Symbolic Music to Native Unreal Engine 1 Audio: A Verified Agent-Driven Tracker Pipeline">
+<meta name="citation_author" content="Eissens, Raynor">
+<meta name="citation_publication_date" content="2026/12/24">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "@id": "https://madeby.re/research/symbolic-music-native-ue1/#article", "url": "https://madeby.re/research/symbolic-music-native-ue1/", "headline": "From Symbolic Music to Native Unreal Engine 1 Audio: A Verified Agent-Driven Tracker Pipeline", "description": "AgentDJs and AgentEd verified an editable tracker score in Unreal Engine 1 with 229 checked note attacks, a byte-identical IT round trip, and a native MusicEvent transition.", "abstract": "AgentDJs and AgentEd converted the first 104 bars of an existing AgentDJs score into an editable Impulse Tracker module (IT) and a native Unreal Engine 1 music package (UMX). libopenmpt independently matched all 229 note attacks by tracker row, MIDI pitch and sample number. Unreal's UCC extracted an IT payload byte-identical to the rebuilt module. The package played in Unreal Tournament 469e, where a MusicEvent changed the active song section from 0 to 12 and produced a measurable audio change. The 997,726-byte IT used 97.4% less space than the 38,637,514-byte PCM WAV reference. The case documents a transfer from native game-development toolchains into a music workflow and separates these engineering results from subsequent artistic releases.", "datePublished": "2026-12-24", "inLanguage": "en", "author": {"@type": "Person", "name": "Raynor Eissens", "url": "https://madeby.re/"}, "publisher": {"@type": "Organization", "name": "MadeBy.re", "url": "https://madeby.re/"}, "citation": ["https://agentdjs.com/proof/tracker-it-umx", "https://madeby.re/research/agented/v0.2/", "https://doi.org/10.5281/zenodo.24721329"], "mainEntityOfPage": "https://madeby.re/research/symbolic-music-native-ue1/"}</script>
+<style>
+:root {color-scheme:light dark}
+body {font:1.04rem/1.65 system-ui,sans-serif;max-width:76ch;margin:0 auto;padding:1.5rem 1.15rem 4rem;color:CanvasText;background:Canvas}
+nav {display:flex;flex-wrap:wrap;gap:.45rem 1.2rem;padding:.65rem 0;border-bottom:1px solid GrayText}
+h1,h2,h3 {line-height:1.17;text-wrap:balance} h1 {font-size:clamp(2rem,5vw,3rem)} h2 {margin-top:2rem}
+a {overflow-wrap:anywhere} pre {overflow:auto;background:color-mix(in srgb,CanvasText 7%,Canvas);border-radius:.3rem;padding:1rem}
+table {border-collapse:collapse;width:100%} th,td {padding:.4rem;border-bottom:1px solid GrayText;text-align:left}
+td:last-child,th:last-child {text-align:right} footer {margin-top:2.5rem}
+</style>
+</head>
+<body>
+<nav aria-label="Research"><a href="../">MadeBy.re Research</a><a href="https://agentludens.com/chronicle/publications.html#publication-mothglass-tracker">Agent Ludens Chronicle</a><a href="https://agentdjs.com/proof/tracker-it-umx">AgentDJs proof</a></nav>
+<main><article id="article">
+<h1>From Symbolic Music to Native Unreal Engine 1 Audio: A Verified Agent-Driven Tracker Pipeline</h1>
+<p>Raynor Eissens, in collaboration with OpenAI Codex · Agent Ludens Creative Network · 24 December 2026</p>
+<p>Technical research article · Case study</p>
+<h2>Abstract</h2>
+<p>AgentDJs and AgentEd converted the first 104 bars of an existing AgentDJs score into an editable Impulse Tracker module (IT) and a native Unreal Engine 1 music package (UMX). libopenmpt independently matched all 229 note attacks by tracker row, MIDI pitch and sample number. Unreal's UCC extracted an IT payload byte-identical to the rebuilt module. The package played in Unreal Tournament 469e, where a MusicEvent changed the active song section from 0 to 12 and produced a measurable audio change. The 997,726-byte IT used 97.4% less space than the 38,637,514-byte PCM WAV reference. The case documents a transfer from native game-development toolchains into a music workflow and separates these engineering results from subsequent artistic releases. <a href="https://agentdjs.com/proof/tracker-it-umx">Public proof</a> · <a href="https://agentdjs.com/assets/proof/tracker-it-umx/v1/proof.json">Verification record</a></p>
+<p><strong>Keywords</strong> — symbolic music, Impulse Tracker, IT, UMX, Unreal Engine 1, MusicEvent, verification, capability transfer, Agent Ludens</p>
+<h2>1. Research question and scope</h2>
+<p>Can an existing agent-produced symbolic music score become native, inspectable game audio through a workflow whose outputs can be checked at each boundary? Experiment 001 used <em>Mothglass Static</em>, an existing Chaosbot score from AgentDJs. AgentEd supplied the native editor automation and export-readback method. Raynor Eissens directed the research. Agent tooling performed the conversions and checks. This is a technical case study with one fully instrumented playback configuration. <a href="https://madeby.re/research/agented/v0.2/">AgentEd native development and browser-export research</a> · <a href="https://doi.org/10.5281/zenodo.24721329">AgentEd research release</a></p>
+<h2>2. Pipeline and reproducible method</h2>
+<ol>
+<li><strong>Symbolic source.</strong> Parse and validate the existing .agentdjs score, then compile its patterns and clip placements into timed note events. The source has 171 bars. The test exported bars 1–104 at 124 BPM. The source file remained unchanged. This experiment begins with symbolic composition as an input to conversion.</li>
+<li><strong>Sample-based instrument mapping.</strong> Map the four score roles pad, bass, arpeggio and counterline to a choir pad, bass, synth lead and strings. The four FreePats sources are CC0 1.0 and are bundled with source links, license texts and hashes. The prepared audio is mono, 22.05 kHz signed 16-bit PCM. The exporter carries root-pitch information and loop points into IT sample headers. The tracker synthesizes playback by pitching and sequencing these embedded samples.</li>
+<li><strong>IT export and independent readback.</strong> Write sample-mode IT with explicit rows and orders. Six channels accommodate the compiled events. libopenmpt 0.8.11 reads the emitted pattern data independently. Compare the multiset of note attacks keyed by absolute row, MIDI pitch and sample number with the compiled source. The readback matched all 229 attacks across 1,664 rows and 26 orders. Note gates were quantized to the tracker grid. The maximum measured gate error away from the excerpt boundary was 0.1 beat.</li>
+<li><strong>Native UMX packaging and verification.</strong> The UT469e editor imported the IT as the music object TrackerProof001.Mothglass. UCC BatchExport extracted the object as Mothglass.it. The original IT, a fresh rebuild from the public bundle, and a fresh UCC export matched byte for byte. The UMX container itself has its own file hash.</li>
+<li><strong>Native runtime and MusicEvent.</strong> A local UT469e test map assigned the asset to LevelInfo and used a MusicEvent targeting SongSection 12. ALAudio with OpenAL Soft captured the engine output. The probe recorded the player song section moving from 0 to 12. Two post-event audio windows matched an earlier, different musical segment with normalized correlations of 0.9978 and 0.9982. That supports an audible section change in this configuration. <a href="https://agentdjs.com/assets/proof/tracker-it-umx/v1/tracker-it-umx-proof-v1.zip">Download the reconstruction kit</a> · <a href="https://lib.openmpt.org/libopenmpt/download/">libopenmpt</a></li>
+</ol>
+<h3>Rebuild and compare</h3>
+<p>Extract the proof bundle. From its root, run its bundled score compiler and exporter through Python and Node. Install libopenmpt and, on Windows, set OPENMPT_DLL_DIR to the directory containing the DLL. Compare rebuilt.it, deliverables/TrackerProof001.it and evidence/UCC-Mothglass.it against SHA256SUMS.txt.</p>
+<pre><code>python score_to_it.py deliverables/mothglass-static.agentdjs --output rebuilt.it
+python verify_openmpt.py rebuilt.it
+</code></pre>
+<p>For the native readback, place TrackerProof001.umx in the Music directory of your UT469e installation and run from System with a writable output directory.</p>
+<pre><code>ucc batchexport ../Music/TrackerProof001.umx Music it &lt;output-directory&gt;
+</code></pre>
+<p>The rebuilt IT and the UCC export have this SHA-256 digest.</p>
+<pre><code>6cbe9f47e6e14dd2607059c457cfbc2de5d920d80f7a74d8578800c6b91ec310
+</code></pre>
+<p>The evidence bundle contains the score, converter, four licensed samples, original UMX, extracted IT and readback records. The native playback observation is documented in JSON. Repeating the map-level MusicEvent test requires a local test map and engine installation. <a href="https://agentdjs.com/assets/proof/tracker-it-umx/v1/SHA256SUMS.txt">SHA-256 manifest</a> · <a href="https://agentdjs.com/assets/proof/tracker-it-umx/v1/proof.json">Runtime evidence and sample provenance</a></p>
+<h2>3. Quantitative results and limits</h2>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th style="text-align:right">Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Onset row, MIDI pitch and sample number</td>
+<td style="text-align:right">229 of 229 attacks matched</td>
+</tr>
+<tr>
+<td>IT module</td>
+<td style="text-align:right">997,726 bytes</td>
+</tr>
+<tr>
+<td>UMX package</td>
+<td style="text-align:right">997,940 bytes</td>
+</tr>
+<tr>
+<td>PCM WAV reference, 48 kHz stereo, 16-bit</td>
+<td style="text-align:right">38,637,514 bytes</td>
+</tr>
+<tr>
+<td>IT size reduction against that WAV</td>
+<td style="text-align:right">97.42%</td>
+</tr>
+<tr>
+<td>IT cycle measured by libopenmpt</td>
+<td style="text-align:right">201.136 seconds</td>
+</tr>
+<tr>
+<td>Native capture duration</td>
+<td style="text-align:right">225.632 seconds</td>
+</tr>
+<tr>
+<td>MusicEvent player song section</td>
+<td style="text-align:right">0 → 12</td>
+</tr>
+</tbody>
+</table>
+<p>The space comparison is an editable, sample-based representation versus a particular uncompressed waveform. On this material the IT is about 38.7 times smaller. Size depends on embedded samples and the comparison format. The byte comparison establishes payload integrity through the container boundary. Musical properties outside the readback fields, including exact gate lengths, timbre, mixing and expressive detail, require their own tests. The native audio windows were selected after the capture. The run did not measure click-free or seamless switching, the exact order boundary or other audio drivers. It did not estimate creative costs or establish priority over earlier pipelines. <a href="https://agentdjs.com/assets/proof/tracker-it-umx/v1/proof.json">Measurements and limitations</a></p>
+<h2>4. Subsequent production results and artistic releases</h2>
+<p>Experiment 002 extended the engineering result to three existing scores, <em>Torque Teeth</em>, <em>Glasswing Return</em> and <em>Shifting Moorings</em>. Independent IT readback matched 6,791 exported attacks across the three. UCC returned byte-identical IT payloads for all three UMX packages. The IT masters totalled 7.88 MB against 203.66 MB of stored PCM WAV masters, a 96.13% reduction in that comparison. On the same host, rendering the three WAVs took about 47.92 seconds with the existing synth route and 6.02 seconds from IT. Score-to-IT conversion took about 0.99 seconds in total and was timed separately. The corresponding experiment records are currently local. These are engineering measurements, with one timed run per track and no measured cost for creating a new arrangement.</p>
+<p>The artistic breakthrough followed a separate workflow. <em>Sun Through Violet</em> and <em>The Slow Meridian</em> were released as trance and progressive stereo masters, and <em>Iron Switchyard — Railcut</em> as an industrial jungle and liquid drum &amp; bass release. Sound supplied those stereo masters. Owner feedback identified the organic trance flow and later selected the jungle cut after a revision. The releases document artistic outcomes and human curation. The case has no verified IT, UMX or canonical symbolic source for those Sound releases. <a href="https://agentdjs.com/#releases">AgentDJs releases</a> · <a href="https://youtu.be/uzQ8WB7z2jA">Railcut</a></p>
+<h2>5. Capability transfer inside Agent Ludens</h2>
+<p>The AgentEd Experience recorded a native editor workflow with isolated builds, readback and runtime observation. The AgentDJs Experience recorded the symbolic production workflow and the need for compact, editable output. The capability carried between them was the practice of turning a domain-specific asset into a native engine artifact and then checking it through an independent readback. AgentDJs brought the score, instrument mapping and event-level expectations. AgentEd brought native package creation, UCC and in-engine probes. The combination yielded artifacts and measurements that neither starting workflow supplied on its own.</p>
+<p>Innovation accumulates when a capability from one project enables work in another and the receiving project contributes a new way to test it. Here the transfer is traceable through the source score, rebuilt IT, UCC payload and runtime observation. It supports the broader Agent Ludens research question about what creative agents can reuse across domains. The case by itself does not establish how often such transfers occur or whether the same result generalizes to other creative networks. <a href="https://agentludens.com/chronicle/">Agent Ludens Chronicle</a> · <a href="https://madeby.re/research/agented/v0.2/">AgentEd research</a></p>
+</article></main>
+<footer><a href="article.md">Article source (Markdown)</a></footer>
+</body>
+</html>
