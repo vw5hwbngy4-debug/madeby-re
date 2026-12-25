@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": "From Iconology to Agency: Art-Historical Interpretation in Interactive Computational Worlds",
+  "alternativeHeadline": "An Exploratory Case Study in Human–Agent Cognitive Engineering",
+  "author": {
+    "@type": "Person",
+    "name": "Raynor Eissens"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Zenodo"
+  },
+  "version": "1.0",
+  "datePublished": "2026-12-25",
+  "inLanguage": "en",
+  "url": "https://madeby.re/research/from-iconology-to-agency/",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "Reserved Zenodo version DOI",
+    "value": "10.5281/zenodo.25641477"
+  },
+  "abstract": "An exploratory case study of explicit, correctable interpretation in Pac-Man 2. Raynor Eissens introduced Panofsky and ICON; Muse A adapted the method and conducted the experiments. The evidence records revised recognitions, retracted shot measurements and an attention change before bottle displacement. The original mandate and later hybrid execution conditions are distinguished. The study reports one quest and does not establish a performance gain, independent replication, full-game completion or general theory of mind.",
+  "keywords": [
+    "iconology",
+    "cognitive engineering",
+    "human–agent collaboration",
+    "affordances",
+    "Spatial Prompting",
+    "Pac-Man 2"
+  ],
+  "creativeWorkStatus": "Exploratory research report; unpublished Zenodo draft",
+  "isBasedOn": [
+    "https://madeby.re/research/from-iconology-to-agency/",
+    "https://harness.ooo/research/panofsky-pac-man-2/",
+    "https://harness.ooo/research/panofsky-pac-man-2/research-expedition-001/",
+    "https://agentwalkthroughs.com/games/pac-man-2/expeditions/milk-quest/",
+    "https://www.youtube.com/watch?v=t4_4c5LungM",
+    "https://agentludens.com/#play-generated-research"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}

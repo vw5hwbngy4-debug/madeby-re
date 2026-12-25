@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Cite the version-specific DOI after registration."
+type: dataset
+title: "Supplementary research package for From Iconology to Agency"
+authors:
+  - family-names: Eissens
+    given-names: Raynor
+version: "1.0"
+url: "https://madeby.re/research/from-iconology-to-agency/"
+preferred-citation:
+  type: report
+  title: "From Iconology to Agency: Art-Historical Interpretation in Interactive Computational Worlds"
+  authors:
+    - family-names: Eissens
+      given-names: Raynor
+  year: 2026
+  publisher:
+    name: Zenodo
+  version: "1.0"
+  doi: "10.5281/zenodo.25641477"
+  url: "https://madeby.re/research/from-iconology-to-agency/"
