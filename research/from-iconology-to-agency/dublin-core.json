@@ -22,8 +22,9 @@
   "dc:language": "en",
   "dc:publisher": "Zenodo",
   "dc:identifier": "10.5281/zenodo.25641477",
-  "doiStatus": "reserved; registration pending publication approval",
+  "doiStatus": "registered",
   "dc:relation": [
+    "https://zenodo.org/records/25641477",
     "https://madeby.re/research/from-iconology-to-agency/",
     "https://harness.ooo/research/panofsky-pac-man-2/",
     "https://harness.ooo/research/panofsky-pac-man-2/research-expedition-001/",

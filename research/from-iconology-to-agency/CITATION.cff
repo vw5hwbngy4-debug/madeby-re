@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the version-specific DOI after registration."
+message: "Cite the research report using the version-specific DOI."
 type: dataset
 title: "Supplementary research package for From Iconology to Agency"
 authors:
@@ -18,4 +18,4 @@ preferred-citation:
     name: Zenodo
   version: "1.0"
   doi: "10.5281/zenodo.25641477"
-  url: "https://madeby.re/research/from-iconology-to-agency/"
+  url: "https://doi.org/10.5281/zenodo.25641477"

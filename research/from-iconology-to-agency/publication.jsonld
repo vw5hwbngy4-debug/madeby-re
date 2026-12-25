@@ -17,7 +17,7 @@
   "url": "https://madeby.re/research/from-iconology-to-agency/",
   "identifier": {
     "@type": "PropertyValue",
-    "propertyID": "Reserved Zenodo version DOI",
+    "propertyID": "Zenodo version DOI",
     "value": "10.5281/zenodo.25641477"
   },
   "abstract": "An exploratory case study of explicit, correctable interpretation in Pac-Man 2. Raynor Eissens introduced Panofsky and ICON; Muse A adapted the method and conducted the experiments. The evidence records revised recognitions, retracted shot measurements and an attention change before bottle displacement. The original mandate and later hybrid execution conditions are distinguished. The study reports one quest and does not establish a performance gain, independent replication, full-game completion or general theory of mind.",
@@ -29,7 +29,8 @@
     "Spatial Prompting",
     "Pac-Man 2"
   ],
-  "creativeWorkStatus": "Exploratory research report; unpublished Zenodo draft",
+  "creativeWorkStatus": "Published exploratory research report",
+  "sameAs": "https://doi.org/10.5281/zenodo.25641477",
   "isBasedOn": [
     "https://madeby.re/research/from-iconology-to-agency/",
     "https://harness.ooo/research/panofsky-pac-man-2/",
