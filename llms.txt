@@ -45,6 +45,8 @@ The project uses Unreal Engine 1 and Tactical Ops 3.4. Gustave Eiffel’s histor
 
 ## Research
 
+- [From Iconology to Agency](https://madeby.re/research/from-iconology-to-agency/): Raynor Eissens’s exploratory academic synthesis with Muse A as research agent. [Technical evidence on Harness.ooo](https://harness.ooo/research/panofsky-pac-man-2/).
+
 The Agent Ludens mindset treats play and speculation as ways to explore possibilities. Conceptual writing proposes ideas. Technical reports document specific tests and observations. A DOI is a persistent publication identifier. Check each work for the nature of its evidence and review status.
 
 - [The Raynor Stack](https://madeby.re/research/raynor-stack/), a conceptual framework for thinking about time, attention, and abundant intelligence.

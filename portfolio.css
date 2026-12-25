@@ -62,6 +62,8 @@ h1, h2, h3 { font-family: Georgia, serif; font-weight: 600; letter-spacing: -.04
 .research-intro p { max-width: 50ch; margin-block: .6rem 1rem; line-height: 1.65 }
 .research-list { border-top: 1px solid var(--line) }
 .research-list article { border-bottom: 1px solid var(--line); padding: .9rem 0 }
+.research-list .research-feature img { display: block; width: 100%; height: auto; margin: .8rem 0; border-radius: .45rem }
+.research-list .research-feature p + p { margin-top: .55rem }
 .research-list .note { padding: .82rem 0 0 }
 .network {
   border: 0;

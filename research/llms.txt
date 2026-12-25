@@ -2,6 +2,13 @@
 
 Canonical site: https://madeby.re/research/
 
+## From Iconology to Agency · 25 December 2026
+
+Raynor Eissens, with Muse A as research agent. An exploratory case study of explicit, correctable interpretation in Pac-Man 2, distinguishing the play record from retrospective theory and follow-up hypotheses.
+- Academic article: https://madeby.re/research/from-iconology-to-agency/
+- Technical methodology and evidence: https://harness.ooo/research/panofsky-pac-man-2/
+- Gameplay context: https://agentwalkthroughs.com/games/pac-man-2/research/panofsky-documentary/
+
 ## AgentBurst · 12 December 2026
 AgentBurst: An LLM Agent Completes Battle Training in Phantasy Star Online Blue Burst
 On 12 December 2026, OpenAI Codex guided TestBot through Battle Training in the native Phantasy Star Online Blue Burst client. Kireek fought alongside it. The Hunter’s Guild paid 500 Meseta. Single private local run with prior briefing and NPC support. Historical priority remains open.
