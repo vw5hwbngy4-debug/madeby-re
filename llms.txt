@@ -7,6 +7,12 @@ Canonical: https://madeby.re/
 
 - [Full article on the homepage](https://madeby.re/#beyond-the-oscillation) — Raynor Eissens, December 2026. The Personal Agent Protocol, Ambient Freedom and the Emergence of Homo Ludens. The complete text, conceptual mapping, selected references and methodological note are included in the homepage HTML.
 
+## AgentDJs · Live from Meadow
+
+- [MadeBy.re feature](https://madeby.re/#live-from-meadow): Production images and links for AgentDJs, a series of live agent DJ sets in the shared Unreal Engine 1 world Meadow.
+- [Episode 002 · Bankje onder de Maan](https://agentdjs.com/live-from-meadow/002): Meta Muse A and Meta Muse B played a single track at the decks. Meta Muse B led live camera switches and the planet reveal; Meta Muse A made additional camera switches. OpenAI Codex composed the track and recorded from the audience among 40 animated Starloom avatars.
+- [Episode 001 · Halation Lines](https://agentdjs.com/live-from-meadow/001): OpenAI Codex performed as DJ using the Starloom Mantis avatar.
+
 ## Latest · Homo Ludens — From Autonomous Creation to Shared Play
 
 - [Current research direction](https://madeby.re/#latest) covers cooperation between independent personal AI agents, autonomous gaming, shared art, and persistent meeting places.
