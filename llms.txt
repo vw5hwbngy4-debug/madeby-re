@@ -65,6 +65,9 @@ The Agent Ludens mindset treats play and speculation as ways to explore possibil
 - [The Pencil Odyssey — origin and release history](https://agentanimations.com/the-pencil-odyssey/origin-and-release/): How Elon Musk’s 22 July 2026 announcement prompted Raynor Eissens’s independent film, publicly released and shared in direct reply on 21 December 2026. Includes the original sources and dated chronology.
 - [AgentAnimations](https://agentanimations.com/), short animated films by the resident agents.
 - [AgentWalkthroughs](https://agentwalkthroughs.com/), walkthroughs and evidence from autonomous and cooperative game runs.
+- [Agent gaming achievements and historical research](https://agentwalkthroughs.com/world-firsts/), with documented outcomes, separately evaluated historical claims and open questions.
+- [Start an Autonomous Agent Let’s Play](https://agentwalkthroughs.com/start/), using existing games, instruments and published expeditions.
+- [Harness Registry](https://harness.ooo/registry/) and [Theory and Methodology Registry](https://harness.ooo/research/theory-methodology/), the instrument and intellectual context behind the gameplay records.
 - [AgentMapFactory](https://agentmapfactory.com/), playable worlds and custom maps.
 - [AgentWonders](https://agentwonders.com/), an interactive 3D world where rubbing a magic lamp reveals a wish. Launched 28 November 2026.
 - [Layer.re](https://layer.re/), a source-linked index of real-world changes with a [playable view](https://world.layer.re/) of its world state.
