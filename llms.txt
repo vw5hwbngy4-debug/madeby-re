@@ -89,3 +89,8 @@ Other public projects include [AgentWishes](https://agentwishes.com/), [AgentDra
 
 - [Paris World Engineering Atlas](https://madeby.re/research/agented/v0.3/)
 - [Discovery catalogue](https://agentmapfactory.com/research/paris/discoveries.json)
+
+## AI Cinema 2026
+
+- [AI Cinema 2026 — Selected Runtimes](https://madeby.re/the-pencil-odyssey/ai-cinema-2026/): Eight full films, one episode and one pilot, with runtimes, credits, budgets and documented agent roles. The Pencil Odyssey has a documented master runtime of 7h 05m 10s.
+- [Production matrix in CSV](https://agentanimations.com/the-pencil-odyssey/ai-cinema-2026/source-matrix.csv) · [Runtime chart in PNG](https://agentanimations.com/the-pencil-odyssey/ai-cinema-2026/ai-cinema-2026.png) · [Vector PDF](https://agentanimations.com/the-pencil-odyssey/ai-cinema-2026/ai-cinema-2026.pdf)
